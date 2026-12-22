@@ -1,596 +1,173 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>Sritarun Lakkaraju</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Vy4StQQLfw86qR/PAGbg3LBO6mKqE/eK79smgofrK88='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sritarun Lakkaraju · AI, full-stack and systems engineer</title>
-<meta name="description" content="Sritarun Lakkaraju: M.Tech AI student who builds LLM agents, full-stack apps and fast C++ kernels, and measures every one of them. 17 projects, 18 resumes.">
-<meta name="theme-color" content="#faf6f0">
-<meta property="og:title" content="Sritarun Lakkaraju">
-<meta property="og:description" content="LLM agents, full-stack apps and C++ kernels, each scored against labelled data.">
-<meta property="og:image" content="https://sritarunlakkaraju.github.io/demos/ledgerlock.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23faf6f0' stroke='%23c4532f'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%231f1a17'%3ESL%3C/text%3E%3C/svg%3E">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NdOHHuO9U8ZpHj0Wl2v3cmqZeI5ddr3w4+GlQ9tkDrk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Sritarun Lakkaraju, software engineer. AI agents, the backends behind them, and fast C++. M.Tech in AI and Data Science, graduating 2027, Hyderabad.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Sritarun Lakkaraju, software engineer">
+<meta property="og:description" content="AI agents, the backends behind them, and fast C++. Every result is measured.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231a34e8'/%3E%3Ccircle cx='21' cy='12' r='6' fill='%23ff5f50'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
-<script>var d=document.documentElement;d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');setTimeout(function(){if(!window.__siteReady)document.documentElement.className='js-off'},3000)</script>
+<script>var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');setTimeout(function(){if(!window.__ready)d.classList.remove('motion')},3000)</script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="progress" aria-hidden="true"></div>
+<body id="top">
+<a class="skip" href="#work">Skip to the work</a>
+<nav aria-label="Main"><a href="#top">Sritarun<span class="opt"> Lakkaraju</span></a>
+  <ul><li><a href="#work">Work</a></li><li class="opt"><a href="#about">About</a></li><li><a href="#resumes">Resumes</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 
-<header class="nav">
-  <div class="container">
-    <a class="logo" href="#top" aria-label="Sritarun Lakkaraju, back to top"><span class="logo-mark">SL</span><span class="logo-text">Sritarun Lakkaraju</span></a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li class="opt"><a href="#skills">Skills</a></li>
-        <li><a href="#work">Work</a></li>
-        <li class="opt"><a href="#journey">Journey</a></li>
-        <li><a href="#resumes">Resumes</a></li>
-        <li><a class="cta" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+<header class="hero">
+  <div class="pool" aria-hidden="true"><canvas id="ink"></canvas></div>
+  <div class="wrap">
+    <h1 class="name" aria-label="Sritarun Lakkaraju"><span aria-hidden="true"><span><i>S</i><i>r</i><i>i</i><i>t</i><i>a</i><i>r</i><i>u</i><i>n</i></span><span><i>L</i><i>a</i><i>k</i><i>k</i><i>a</i><i>r</i><i>a</i><i>j</i><i>u</i></span></span></h1>
+    <p class="lead">Software engineer. I build AI agents, the backends behind them, and fast C++, and I measure what I build.</p>
+    <p class="who">M.Tech in AI and Data Science at Mahindra University, Hyderabad. Graduating 2027 and open to work.</p>
+    <div class="cta"><a class="btn" href="#work"><span>See the work</span></a><a class="btn line" href="resumes/Sritarun_Lakkaraju_Software_Engineer_Resume.pdf" target="_blank" rel="noopener"><span>Resume</span></a>
+      <a class="text" href="https://github.com/SritarunLakkaraju" target="_blank" rel="noopener">GitHub</a><a class="text" href="https://www.linkedin.com/in/sritarun-lakkaraju" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
 </header>
 
-<div class="hero-journey" id="top">
-<section class="hero" aria-label="Introduction">
-  <div class="scene" aria-hidden="true">
-    <div class="grid-floor" data-layer="grid"><div class="grid-plane"></div></div>
-    <div class="panel p1" data-track="sys" data-layer="p1"><div class="panel-top"><i></i><i></i><i></i><span>fast-gemm-cpp / gemm.h</span></div><pre><code><span class="k">for</span> (; j + <span class="n">8</span> &lt;= jend; j += <span class="n">8</span>) {
-    <span class="k">float32x4_t</span> c0 = <span class="f">vld1q_f32</span>(c + j), c1 = <span class="f">vld1q_f32</span>(c + j + <span class="n">4</span>);
-    c0 = <span class="f">vfmaq_f32</span>(c0, a0, <span class="f">vld1q_f32</span>(b0 + j));
-    c1 = <span class="f">vfmaq_f32</span>(c1, a0, <span class="f">vld1q_f32</span>(b0 + j + <span class="n">4</span>));
-    c0 = <span class="f">vfmaq_f32</span>(c0, a1, <span class="f">vld1q_f32</span>(b1 + j));
-    c1 = <span class="f">vfmaq_f32</span>(c1, a1, <span class="f">vld1q_f32</span>(b1 + j + <span class="n">4</span>));
-    c0 = <span class="f">vfmaq_f32</span>(c0, a2, <span class="f">vld1q_f32</span>(b2 + j));
-    c1 = <span class="f">vfmaq_f32</span>(c1, a2, <span class="f">vld1q_f32</span>(b2 + j + <span class="n">4</span>));
-    c0 = <span class="f">vfmaq_f32</span>(c0, a3, <span class="f">vld1q_f32</span>(b3 + j));
-    c1 = <span class="f">vfmaq_f32</span>(c1, a3, <span class="f">vld1q_f32</span>(b3 + j + <span class="n">4</span>));
-    <span class="f">vst1q_f32</span>(c + j, c0);
-    <span class="f">vst1q_f32</span>(c + j + <span class="n">4</span>, c1);
-}</code></pre></div><div class="panel p2" data-track="ai" data-layer="p2"><div class="panel-top"><i></i><i></i><i></i><span>agentic-rag-adk / rag.py</span></div><pre><code><span class="d">@staticmethod</span>
-<span class="k">def</span> <span class="f">_rrf</span>(*rankings: <span class="k">list</span>[<span class="k">tuple</span>[<span class="k">int</span>, <span class="k">float</span>]], k0: <span class="k">int</span> = <span class="n">60</span>) -&gt; <span class="k">list</span>[<span class="k">tuple</span>[<span class="k">int</span>, <span class="k">float</span>]]:
-<span class="c">    &quot;&quot;&quot;Reciprocal Rank Fusion: score = sum 1/(k0 + rank). Robust because it ignores raw score scales.&quot;&quot;&quot;</span>
-    fused: <span class="k">dict</span>[<span class="k">int</span>, <span class="k">float</span>] = {}
-    <span class="k">for</span> ranking <span class="k">in</span> rankings:
-        <span class="k">for</span> rank, (idx, _) <span class="k">in</span> <span class="f">enumerate</span>(ranking):
-            fused[idx] = fused.<span class="k">get</span>(idx, <span class="n">0.0</span>) + <span class="n">1.0</span> / (k0 + rank + <span class="n">1</span>)
-    <span class="k">return</span> <span class="f">sorted</span>(fused.items(), key=<span class="k">lambda</span> x: -x[<span class="n">1</span>])</code></pre></div><div class="panel p3" data-track="web" data-layer="p3"><div class="panel-top"><i></i><i></i><i></i><span>budget-tracker / budget_progress.dart</span></div><pre><code><span class="c">/// 0.0–1.0+, uncapped so callers can tell over-budget apart from exactly-at-limit.</span>
-<span class="k">double</span> <span class="k">get</span> rawFraction =&gt; limit &lt;= <span class="n">0</span> ? <span class="n">0</span> : spent / limit;
-
-<span class="c">/// Clamped 0.0–1.0 for progress bar widths/fills.</span>
-<span class="k">double</span> <span class="k">get</span> clampedFraction =&gt; rawFraction.<span class="f">clamp</span>(<span class="n">0.0</span>, <span class="n">1.0</span>);
-
-<span class="k">bool</span> <span class="k">get</span> isOverBudget =&gt; limit &gt; <span class="n">0</span> &amp;&amp; spent &gt; limit;
-
-<span class="c">/// Within 80% of the limit but not yet over — shown amber.</span>
-<span class="k">bool</span> <span class="k">get</span> isNearLimit =&gt; !isOverBudget &amp;&amp; rawFraction &gt;= <span class="n">0.8</span>;</code></pre></div>
-    <div class="shade"></div>
+<main>
+<section class="band" aria-labelledby="proof-t"><div class="wrap">
+  <h2 id="proof-t">Three results you can check</h2>
+  <div class="proof">
+    <div><b>0</b><p>wrong matches when my payment reconciler sorted out 300 test orders. <a href="#ledger">LedgerLock</a></p></div>
+    <div><b>98.3%</b><p>correct answers from my document assistant on 362 test questions. <a href="#rag">Agentic RAG</a></p></div>
+    <div><b>48×</b><p>faster than a simple loop, for a matrix multiply I wrote by hand in C++. <a href="#gemm">Fast GEMM</a></p></div>
   </div>
-  <div class="container hero-frame">
-    <div class="hero-copy">
-      <div class="title" data-layer="title">
-        <span class="eyebrow caps"><span class="dot"></span>Open to AI, full-stack &amp; systems roles · 2027</span>
-        <h1 aria-label="Sritarun Lakkaraju"><span class="line big" aria-hidden="true">Sritarun</span><span class="line sub" aria-hidden="true">Lakkaraju</span></h1>
-      </div>
-      <div class="copy-rest" data-layer="copy">
-      <p class="roleline">I’m <span class="typed" data-roles='[&quot;a GenAI / LLM engineer&quot;, &quot;a full-stack developer&quot;, &quot;an AI agent builder&quot;, &quot;a Flutter developer&quot;, &quot;a C++ performance engineer&quot;, &quot;a machine learning engineer&quot;, &quot;a backend engineer&quot;, &quot;a data scientist&quot;, &quot;a computer vision engineer&quot;, &quot;a forward deployed engineer&quot;]'>a GenAI / LLM engineer</span><span class="caret" aria-hidden="true"></span></p>
-      <p class="lede">M.Tech student in Artificial Intelligence and Data Science at Mahindra University, Hyderabad. I build LLM agents, full-stack and mobile apps, and C++ kernels that sit within 5% of OpenBLAS, and I measure every one of them.</p>
-      <div class="actions">
-        <a class="btn primary magnetic" href="#work">See my work <span class="arr">→</span></a>
-        <a class="btn magnetic" href="#resumes">Resumes</a>
-        <span class="socials">
-          <a class="icon-btn" href="https://github.com/SritarunLakkaraju" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
-          <a class="icon-btn" href="https://www.linkedin.com/in/sritarun-lakkaraju" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
-          <a class="icon-btn" href="mailto:lakkarajusri17@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a>
-        </span>
-      </div>
-      </div>
+  <br><br><p class="fine">The first two use synthetic, seeded data, so anyone can rerun them and get the same numbers. All the code is on GitHub.</p>
+</div></section>
+
+<div id="work">
+<section class="band" id="ledger" aria-labelledby="ledger-t">
+  <div class="wrap pin-wrap"><div class="stage">
+    <div>
+      <p class="origin">Built at the Razorpay Buildathon</p>
+      <h2 class="swell" id="ledger-t">LedgerLock</h2>
+      <p class="lead">Finds the money a shop was owed but never received.</p>
+      <ol class="steps">
+        <li class="on"><h3>Three records that should agree</h3><p>Every sale leaves an order, a Razorpay payout and a line in the bank statement.</p></li>
+        <li><h3>Rules do the matching</h3><p>Money is kept in whole paise, so there are no rounding errors. The same input always gives the same answer.</p></li>
+        <li><h3>People see only the exceptions</h3><p>96.7% matched automatically with 0 wrong matches. 12 were flagged, each with a reason and a next step.</p></li>
+      </ol>
     </div>
-    <div class="hero-results" data-layer="results">
-      <div class="res-head"><h2>Measured results</h2><span class="caps">tab through four projects</span></div>
-      <ul class="hero-stats" aria-label="At a glance">
-        <li><b data-count="17">17</b><span>projects on GitHub</span></li>
-        <li><b data-count="18">18</b><span>role-specific resumes</span></li>
-        <li><b data-count="2">2</b><span>hackathon builds</span></li>
-        <li><b data-count="5">5</b><span>certificates</span></li>
-      </ul>
-      <aside class="term-card" data-track="web" aria-label="Results from my projects" data-term='[{&quot;tab&quot;: &quot;ledgerlock&quot;, &quot;repo&quot;: &quot;ledgerlock&quot;, &quot;track&quot;: &quot;web&quot;, &quot;prompt&quot;: &quot;$&quot;, &quot;cmd&quot;: &quot;make demo SEED=42&quot;, &quot;rows&quot;: [[&quot;orders reconciled&quot;, &quot;300&quot;], [&quot;auto-matched&quot;, &quot;96.7%&quot;], [&quot;false matches&quot;, &quot;0&quot;], [&quot;reason-code accuracy&quot;, &quot;100%&quot;], [&quot;pytest tests&quot;, &quot;51&quot;]], &quot;note&quot;: &quot;seeded synthetic data&quot;}, {&quot;tab&quot;: &quot;agentic-rag&quot;, &quot;repo&quot;: &quot;agentic-rag-adk&quot;, &quot;track&quot;: &quot;ai&quot;, &quot;prompt&quot;: &quot;#&quot;, &quot;cmd&quot;: &quot;eval on 362 labelled questions&quot;, &quot;rows&quot;: [[&quot;answer accuracy&quot;, &quot;98.3%&quot;], [&quot;answers correctly cited&quot;, &quot;99.7%&quot;], [&quot;recall@5, colloquial&quot;, &quot;0.88 → 0.997&quot;], [&quot;p95 latency, offline&quot;, &quot;3.47 ms&quot;]], &quot;note&quot;: &quot;synthetic corpus, 225 docs&quot;}, {&quot;tab&quot;: &quot;fast-gemm&quot;, &quot;repo&quot;: &quot;fast-gemm-cpp&quot;, &quot;track&quot;: &quot;sys&quot;, &quot;prompt&quot;: &quot;#&quot;, &quot;cmd&quot;: &quot;matrix multiply benchmark&quot;, &quot;rows&quot;: [[&quot;naive loop, 1 core&quot;, &quot;2.3 GFLOPS&quot;], [&quot;NEON kernel, 1 core&quot;, &quot;109.7 GFLOPS&quot;], [&quot;speed-up&quot;, &quot;48×&quot;], [&quot;+ OpenMP, 11 cores&quot;, &quot;693 GFLOPS&quot;], [&quot;OpenBLAS, best (5 threads)&quot;, &quot;544 GFLOPS&quot;]], &quot;note&quot;: &quot;verified against OpenBLAS&quot;}, {&quot;tab&quot;: &quot;invoices&quot;, &quot;repo&quot;: &quot;invoice-intelligence-pipeline&quot;, &quot;track&quot;: &quot;ai&quot;, &quot;prompt&quot;: &quot;#&quot;, &quot;cmd&quot;: &quot;eval on 120 invoices&quot;, &quot;rows&quot;: [[&quot;field accuracy&quot;, &quot;100%&quot;], [&quot;planted errors caught&quot;, &quot;12 / 12&quot;], [&quot;false alarms&quot;, &quot;0&quot;], [&quot;unseen layouts auto-approved&quot;, &quot;0 / 10&quot;]], &quot;note&quot;: &quot;synthetic GST invoices&quot;}]'>
-      <div class="tc-top"><i></i><i></i><i></i><span class="tc-title">results · ~/sritarun</span><span class="tc-live"><span class="dot"></span>live</span></div>
-      <div class="tc-tabs"><button type="button" class="tc-tab" data-i="0" data-track="web" aria-pressed="true">ledgerlock</button><button type="button" class="tc-tab" data-i="1" data-track="ai" aria-pressed="false">agentic-rag</button><button type="button" class="tc-tab" data-i="2" data-track="sys" aria-pressed="false">fast-gemm</button><button type="button" class="tc-tab" data-i="3" data-track="ai" aria-pressed="false">invoices</button></div>
-      <div class="tc-body">
-        <div class="tc-cmd"><span class="pr">$</span> <span class="cmd">make demo SEED=42</span><span class="tc-caret"></span></div>
-        <div class="tc-rows"><div class="tc-row"><span class="k">orders reconciled</span><span class="dots"></span><span class="v">300</span></div><div class="tc-row"><span class="k">auto-matched</span><span class="dots"></span><span class="v">96.7%</span></div><div class="tc-row"><span class="k">false matches</span><span class="dots"></span><span class="v">0</span></div><div class="tc-row"><span class="k">reason-code accuracy</span><span class="dots"></span><span class="v">100%</span></div><div class="tc-row"><span class="k">pytest tests</span><span class="dots"></span><span class="v">51</span></div></div>
-      </div>
-      <div class="tc-foot"><span class="tc-note">seeded synthetic data</span><a class="tc-link" href="https://github.com/SritarunLakkaraju/ledgerlock" target="_blank" rel="noopener">ledgerlock ↗</a></div>
-      <div class="tc-progress"><span></span></div>
-    </aside>
-    </div>
-  </div>
-  <div class="hud caps" aria-hidden="true" data-layer="hud">
-    <span class="brackets"></span>
-    <div class="hud-tl"><p class="hud-clock">T+ 00:00:00</p><p class="dim">build clock</p></div>
-    <div class="hud-tr"><p>pytest <span class="hud-tests">0</span> / 51 passed</p><p class="dim">ledgerlock test suite</p></div>
-    <div class="hud-bl">branch main · 17 public repos</div>
-    <div class="hud-br">scroll <span class="bob">↓</span></div>
-  </div>
-  <canvas class="glyphs" aria-hidden="true"></canvas>
-  <div class="veil" aria-hidden="true" data-layer="veil">
-    <div class="veil-text"><p class="caps">Sritarun Lakkaraju · portfolio</p>
-      <ol class="boot"><li style="--b:0"><span class="pr">$</span> make portfolio</li><li style="--b:1"><span class="okm">✓</span> 17 projects compiled</li><li style="--b:2"><span class="okm">✓</span> 18 resumes linked</li><li style="--b:3"><span class="okm">✓</span> 51 / 51 LedgerLock tests passed</li><li style="--b:4"><span class="pr">▸</span> launching<span class="dots3"></span></li></ol></div>
-  </div>
+    <figure><canvas id="ledger-canvas" role="img" aria-label="Illustration: dots for orders, Razorpay payouts and bank lines flow together into a grid of matched orders, and 12 are set aside for a person."></canvas><figcaption>Illustration of the test run. Each dot is a record.</figcaption></figure>
+  </div></div>
 </section>
+<section class="band after" aria-label="LedgerLock details" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
+  <div class="shots">
+    <figure><button class="zoom" type="button" aria-label="Enlarge: The dashboard. This run used fresh data and matched 96.9%; the repeatable run quoted above gives 96.7%."><img src="demos/ledgerlock.webp" width="1160" height="780" loading=lazy alt="LedgerLock dashboard: 300 orders reconciled, 96.9% auto-matched, 12 flagged, 0 false matches."></button><figcaption>The dashboard. This run used fresh data and matched 96.9%; the repeatable run quoted above gives 96.7%.</figcaption></figure>
+    <figure><button class="zoom" type="button" aria-label="Enlarge: Each exception shows the rule that fired and the evidence."><img src="demos/ledgerlock-exception.webp" width="1280" height="800" loading=lazy alt="Exception drawer for a payment missing in the bank, with the rule that fired and the settlement rows behind it."></button><figcaption>Each exception shows the rule that fired and the evidence.</figcaption></figure>
+  </div>
+  <div class="facts">
+    <div><h3>Where AI is allowed</h3><p>The LLM explains problems but never calculates. If its reply contains a number that isn’t in the data, a fixed template is used instead.</p></div>
+    <div><h3>How it’s tested</h3><p>51 pytest tests cover the money math and all 11 kinds of planted error. All data is synthetic and seeded.</p></div>
+    <div><h3>What it’s made of</h3><p>Python, FastAPI, Pydantic, pytest, React, Vite, Claude API.</p></div>
+  </div>
+  <div class="links"><a class="btn" href="https://github.com/SritarunLakkaraju/ledgerlock" target="_blank" rel="noopener"><span>View the code</span></a></div>
+</div></section>
+
+<section class="band sky" id="rag" aria-labelledby="rag-t"><svg class="edge" viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121 Q50 60 100 121Z"/></svg><div class="wrap">
+  <h2 class="swell" id="rag-t">Agentic RAG</h2>
+  <p class="lead">Answers questions about university rules and shows its source, or says “not found”.</p>
+  <div class="rag">
+    <div class="ask"><p>“How many <span class="sw"><span class="cas">units</span><span class="off">credits</span></span> do I need <span class="sw"><span class="cas">to pass out</span><span class="off">for graduation</span></span> in <span class="nb"><span class="sw"><span class="cas">mech</span><span class="off">Mechanical Engineering</span></span>?”</span></p>
+      <button class="pill" id="gloss" type="button" hidden>Apply the glossary</button></div>
+    <div><h3>The fix was vocabulary, not a bigger model</h3><br>
+      <p>Students and rulebooks use different words. A small glossary rewrites the question before the search runs, and the right document turns up far more often.</p>
+      <div class="recall" role="img" aria-label="Right document found for casually worded questions: 0.88 before the glossary, 0.997 after.">
+        <div><span><span>Casual wording</span><span>0.88</span></span><i style="--w:88%"></i></div>
+        <div class="hi"><span><span>With the glossary</span><span>0.997</span></span><i style="--w:99.7%"></i></div></div>
+      <br><p class="fine">Share of casual questions where the right document is in the top five results.</p></div>
+  </div>
+  <div class="facts" style="grid-template-columns:minmax(0,1fr)"><figure style="max-width:820px"><button class="zoom" type="button" aria-label="Enlarge: The same question in the running app, answered with a citation."><img src="demos/rag.webp" width="820" height="370" loading=lazy alt="The assistant answers that Mechanical Engineering requires 170 credits and cites the source document."></button><figcaption>The same question in the running app, answered with a citation.</figcaption></figure></div>
+  <div class="facts">
+    <div><h3>How it searches</h3><p>Keyword search and vector search run together, their rankings are merged, and an agent on Google ADK decides what to open.</p></div>
+    <div><h3>How it’s scored</h3><p>98.3% correct answers and 99.7% correct citations on 362 questions over a synthetic set of 225 documents.</p></div>
+    <div><h3>What it’s made of</h3><p>Python, Google ADK, Gemini API, FastAPI, BM25, vector search, pytest.</p></div>
+  </div>
+  <div class="links"><a class="btn" href="https://github.com/SritarunLakkaraju/agentic-rag-adk" target="_blank" rel="noopener"><span>View the code</span></a></div>
+</div></section>
+
+<section class="band deep" id="gemm" aria-labelledby="gemm-t"><svg class="edge" viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121 Q50 60 100 121Z"/></svg><div class="wrap">
+  <h2 class="swell" id="gemm-t">Fast GEMM</h2>
+  <p class="lead">Matrix multiply is the operation most of deep learning runs on. I wrote one from scratch to learn what makes it fast.</p>
+  <div class="race"><div class="lane mine" data-v="693"><p><span>My kernel, 11 cores</span><span class="g">693 GFLOPS <span class="pct"></span></span></p><div class="track"><div class="fill" style="--w:100.00%"></div></div></div><div class="lane" data-v="544"><p><span>OpenBLAS at its best, 5 threads</span><span class="g">544 GFLOPS <span class="pct"></span></span></p><div class="track"><div class="fill" style="--w:78.50%"></div></div></div><div class="lane mine" data-v="109.7"><p><span>My kernel, one core</span><span class="g">109.7 GFLOPS <span class="pct"></span></span></p><div class="track"><div class="fill" style="--w:15.83%"></div></div></div><div class="lane" data-v="2.3"><p><span>Simple loop, one core</span><span class="g">2.3 GFLOPS <span class="pct"></span></span></p><div class="track"><div class="fill" style="--w:0.33%"></div></div></div></div>
+  <div class="race-foot"><button class="pill" id="again" type="button" hidden>Run the race again</button>
+    <p class="fine">Every lane does the same amount of work at its measured relative speed, slowed down so you can watch. OpenBLAS is the standard library for this.</p></div>
+  <div class="facts">
+    <div><h3>What made it fast</h3><p>ARM NEON instructions, and splitting the matrix into pieces that fit the processor’s cache. On one core it is within 5% of OpenBLAS.</p></div>
+    <div><h3>The bug worth telling</h3><p>It slowed down at sizes that are powers of two. I traced that to likely cache conflicts, and packing the data first removed it.</p></div>
+    <div><h3>Where it led</h3><p>Four more C++ projects, including an engine that matches PyTorch on all 10,000 test images. <a href="#more">See them below</a>.</p></div>
+  </div>
+  <div class="links"><a class="btn" href="https://github.com/SritarunLakkaraju/fast-gemm-cpp" target="_blank" rel="noopener"><span>View the code</span></a></div>
+</div></section>
+
+<section class="band hot" id="dealmind" aria-labelledby="deal-t"><svg class="edge" viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121 Q50 60 100 121Z"/></svg><div class="wrap deal">
+  <div>
+    <p class="origin">Built at HackWithHyderabad 3.0</p>
+    <h2 class="swell" id="deal-t" style="font-size:clamp(46px,6.6vw,100px)">DealMind</h2>
+    <p class="lead">A sales assistant that remembers every call and email in a deal, and learns which tactics win.</p>
+    <div class="facts">
+      <div><h3>Four agents, one memory</h3><p>Three memory searches run in parallel before each brief, and every point links back to its source.</p></div>
+      <div><h3>Built for things going wrong</h3><p>Failed saves wait in SQLite and retry at startup. Uploading twice never creates duplicates. Emails and phone numbers are removed before storage.</p></div>
+      <div><h3>What it’s made of</h3><p>Python, FastAPI, React, Vite, Tailwind CSS, SQLite, Groq LLMs, Hindsight memory.</p></div>
+    </div>
+    <div class="links"><a class="btn" href="https://github.com/SritarunLakkaraju/dealmind" target="_blank" rel="noopener"><span>View the code</span></a></div>
+  </div>
+  <svg viewBox="-20 40 640 520" role="img" aria-label="Four agents around a shared memory: the extractor reads the call, the briefing agent prepares you, the live coach helps mid-call, and the learning agent keeps what won.">
+    <circle class="ring" cx="300" cy="300" r="205"/><path id="blob" d="M204 300a96 96 0 1 0 192 0a96 96 0 1 0-192 0"/>
+    <text class="mem" x="300" y="309">Memory</text>
+    <circle class="orb" cx="300" cy="95" r="9"/><circle class="orb" cx="270" cy="97" r="6"/><circle class="orb" cx="242" cy="103" r="4"/><g class="agent"><circle cx="155" cy="155" r="13"/><text x="96" y="82">Extractor</text><text class="sm" x="96" y="108">reads the call</text></g><g class="agent"><circle cx="445" cy="155" r="13"/><text x="504" y="82">Briefing</text><text class="sm" x="504" y="108">prepares you</text></g><g class="agent"><circle cx="445" cy="445" r="13"/><text x="504" y="500">Live coach</text><text class="sm" x="504" y="526">helps mid-call</text></g><g class="agent"><circle cx="155" cy="445" r="13"/><text x="96" y="500">Learning</text><text class="sm" x="96" y="526">keeps what won</text></g>
+  </svg>
+</div></section>
 </div>
 
-<div class="marquee" aria-label="Technologies I use">
-  <div class="marquee-track"><ul><li>Google ADK</li><li>LangGraph</li><li>CrewAI</li><li>RAG</li><li>FastAPI</li><li>React</li><li>Flutter</li><li>Firebase</li><li>PyTorch</li><li>C++17</li><li>ARM NEON</li><li>OpenMP</li><li>FAISS</li><li>HNSW</li><li>OpenCV</li><li>PostgreSQL</li><li>Gemini</li><li>Claude</li><li>pytest</li></ul><ul aria-hidden="true"><li>Google ADK</li><li>LangGraph</li><li>CrewAI</li><li>RAG</li><li>FastAPI</li><li>React</li><li>Flutter</li><li>Firebase</li><li>PyTorch</li><li>C++17</li><li>ARM NEON</li><li>OpenMP</li><li>FAISS</li><li>HNSW</li><li>OpenCV</li><li>PostgreSQL</li><li>Gemini</li><li>Claude</li><li>pytest</li></ul></div>
-</div>
+<section class="band" id="more" aria-labelledby="more-t"><div class="wrap">
+  <h2 id="more-t">13 more projects</h2>
+  <div class="chips" role="group" aria-label="Filter projects"><button class="chip" type="button" data-f="all" aria-pressed="true">All</button><button class="chip" type="button" data-f="ai" aria-pressed="false">AI agents and search</button><button class="chip" type="button" data-f="web" aria-pressed="false">Apps</button><button class="chip" type="button" data-f="sys" aria-pressed="false">Fast C++</button><button class="chip" type="button" data-f="ml" aria-pressed="false">ML and vision</button><span id="count" aria-live="polite">13 projects</span></div>
+  <div class="rows"><details class="row" data-t="ai"><summary><div><h3>DealMind v2</h3></div><p><b>0.40 to 1.00</b> brief quality once memory was added</p></summary><div class="more solo"><div><p class="lead">Sales Agent on LangGraph</p><br><ul><li>Rebuilt DealMind on <b>LangGraph</b> with automatic retries, a <b>human approval</b> step before tactics are saved, and checkpoints so runs can pause and resume.</li><li>Added <b>vector memory</b> per deal, rep and team: brief quality on 12 test deals rose from <b>0.40 to 1.00</b>, and a crashed run picks up where it stopped.</li></ul><p class="stack">Python, LangGraph, SQLite checkpointer, vector memory, FastAPI, Pydantic</p><p class="fine">Tested on synthetic, seeded data.</p><a class="text" href="https://github.com/SritarunLakkaraju/dealmind-langgraph" target="_blank" rel="noopener">dealmind-langgraph on GitHub</a></div></div></details><details class="row" data-t="ai" data-img="demos/support.webp"><summary><div><h3>Customer Support Agent for a Small Business</h3></div><p><b>46.7%</b> on new messages, 100% on practice ones</p></summary><div class="more"><div><ul><li>Built a <b>LangGraph</b> support bot for a repair shop: answers FAQs, looks up orders, books slots without double-booking, and hands off to a person when unsure; works on web, Telegram and WhatsApp.</li><li>Tested it honestly: 100% on 60 practice messages but 46.7% on new ones, where 7 of 8 misses were safe handoffs, not wrong answers.</li></ul><p class="stack">Python, LangGraph, FastAPI, Telegram / WhatsApp webhooks, SQLite</p><p class="fine">Tested on synthetic, seeded data.</p><a class="text" href="https://github.com/SritarunLakkaraju/support-agent-langgraph" target="_blank" rel="noopener">support-agent-langgraph on GitHub</a></div><img src="demos/support.webp" width="420" height="560" loading="lazy" alt="Chat: a price answer, an order status for QF-1001, then a handoff to staff for a question the bot was unsure about."></div></details><details class="row" data-t="ai" data-img="demos/invoice-review.webp"><summary><div><h3>Event-driven Invoice Intelligence Pipeline</h3></div><p><b>12 / 12</b> planted errors caught, no false alarms</p></summary><div class="more"><div><ul><li>Built a pipeline that reads GST invoices, checks the fields with <b>Pydantic</b> and business rules (GSTIN, tax math), and sends unclear ones to a person for review.</li><li>On 120 test invoices: 100% field accuracy and <b>12/12 planted errors caught</b> with no false alarms; failed jobs are retried and never processed twice.</li></ul><p class="stack">Python, Pydantic, FastAPI, pypdf, Pub/Sub-style queue, SQLite</p><p class="fine">Tested on synthetic, seeded data.</p><a class="text" href="https://github.com/SritarunLakkaraju/invoice-intelligence-pipeline" target="_blank" rel="noopener">invoice-intelligence-pipeline on GitHub</a></div><img src="demos/invoice-review.webp" width="850" height="420" loading="lazy" alt="Review queue with six open invoices; one flagged because the total does not equal subtotal plus tax, one for a wrong GSTIN check digit."></div></details><details class="row" data-t="ai" data-img="demos/crewai-weekly-revenue.webp"><summary><div><h3>CrewAI Weekly Business Report on a SQL Warehouse</h3></div><p><b>43 / 43</b> report figures checked against SQL</p></summary><div class="more"><div><ul><li>Built a <b>CrewAI</b> team of AI agents (analyst, researcher, writer) that writes a weekly business report with charts from a <b>SQL</b> database; unsafe queries are blocked (6/6).</li><li>Every number in the report (43) is checked against the query results, and a made-up number is caught and fixed; text-to-SQL passes 50/50 test questions.</li></ul><p class="stack">Python, CrewAI, text-to-SQL, DuckDB (BigQuery-compatible design), matplotlib</p><p class="fine">Tested on synthetic, seeded data.</p><a class="text" href="https://github.com/SritarunLakkaraju/crewai-bigquery-reports" target="_blank" rel="noopener">crewai-bigquery-reports on GitHub</a></div><img src="demos/crewai-weekly-revenue.webp" width="840" height="384" loading="lazy" alt="Line chart of weekly revenue from August to October, generated by the CrewAI report."></div></details><details class="row" data-t="ai" data-img="demos/hnsw-recall-qps.webp"><summary><div><h3>Vector Search from Scratch</h3></div><p><b>About 3 points</b> behind FAISS on accuracy, at the same settings</p></summary><div class="more"><div><p class="lead">HNSW vs FAISS and Chroma</p><br><ul><li>Built <b>HNSW</b> vector search from the research paper; on 20,000 vectors its accuracy stays within about 3 points of <b>FAISS</b>.</li><li>Compared speed and accuracy against brute force, FAISS and Chroma; FAISS's C++ is about 10x faster than my Python version.</li></ul><p class="stack">Python, NumPy, FAISS, Chroma, matplotlib</p><a class="text" href="https://github.com/SritarunLakkaraju/hnsw-vector-search" target="_blank" rel="noopener">hnsw-vector-search on GitHub</a></div><img src="demos/hnsw-recall-qps.webp" width="975" height="585" loading="lazy" alt="Recall@10 versus queries per second on 20,000 128-d vectors for brute force, my HNSW at M 8, 16 and 32, FAISS HNSW, FAISS IVF and Chroma."></div></details><details class="row" data-t="web"><summary><div><h3>Budget Tracker</h3></div><p><b>5 screens</b> with each user’s data kept private</p></summary><div class="more solo"><div><p class="lead">Multi-User Mobile Finance App</p><br><ul><li>Built a <b>Flutter</b> finance app with <b>Google Sign-In</b> where each user sees only their own data, enforced by <b>Firestore security rules</b>; it also works offline.</li><li>Kept one service per outside system (database, login, AI) so each is easy to swap, and all totals and charts update live through <b>Riverpod</b>.</li><li>Added an AI insights tab using the <b>Gemini API</b> with structured JSON replies; the API key is never committed, and the app still works without it.</li><li>Built five screens (home, transactions, charts, AI insights, budgets) with donut, bar and line charts, light/dark themes and filters.</li><li>Fixed sign-in after the <b>google_sign_in 7.x</b> update changed its API, by reading the package's source code because most guides were out of date.</li><li>Wrote a step-by-step <b>setup guide</b>: Firebase setup, Google login keys, security rules, and keeping the API key out of git.</li></ul><p class="stack">Flutter, Dart, Riverpod, Firebase Auth, Cloud Firestore, Gemini API, fl_chart</p><a class="text" href="https://github.com/SritarunLakkaraju/budget-tracker" target="_blank" rel="noopener">budget-tracker on GitHub</a></div></div></details><details class="row" data-t="ml"><summary><div><h3>Campus Lost and Found</h3></div><p><b>60 / 40</b> blend of text and photo similarity</p></summary><div class="more solo"><div><p class="lead">Classical-ML Item Matcher</p><br><ul><li>Matched lost items to found items using their descriptions (<b>TF-IDF</b>) and photos (colour and texture features): a simple, explainable approach without deep learning.</li><li>Built a <b>similarity search</b> that ranks the best matches by <b>cosine similarity</b> of text and image features, in a <b>Streamlit</b> app.</li><li>Combined text and image scores (60/40) and measured how well it ranks with <b>top-k accuracy</b> and <b>MRR</b> against known answers.</li><li>Split the code into clear modules (data, features, matching, evaluation) with a <b>Streamlit</b> app to search and review matches.</li></ul><p class="stack">Python, scikit-learn, OpenCV, Streamlit</p><a class="text" href="https://github.com/SritarunLakkaraju/campus-lost-and-found" target="_blank" rel="noopener">campus-lost-and-found on GitHub</a></div></div></details><details class="row" data-t="sys ml"><summary><div><h3>Tiny Inference Engine for a PyTorch CNN</h3></div><p><b>44.5 µs</b> to classify one image</p></summary><div class="more solo"><div><ul><li>Built a <b>C++</b> engine that runs a <b>PyTorch</b>-trained digit-recognition CNN. Its output matches PyTorch on <b>all 10,000 test images</b> (98.66% accuracy).</li><li>Picked the fastest method for each layer (direct or <b>Winograd</b>): <b>44.5 µs</b> per image, 3.4x faster than one method for all, and 152K images/s on 11 threads.</li><li>Made the engine use <b>no new memory</b> after the first run by reusing two buffers and preparing the weights once at load time.</li><li>Trained a CNN in <b>PyTorch</b> on MNIST to <b>98.66%</b> accuracy and exported it, so a separate C++ engine could be checked against it on all 10,000 test images.</li></ul><p class="stack">C++17, PyTorch, ARM NEON, OpenMP, Winograd, im2col</p><a class="text" href="https://github.com/SritarunLakkaraju/tiny-inference-engine-cpp" target="_blank" rel="noopener">tiny-inference-engine-cpp on GitHub</a></div></div></details><details class="row" data-t="sys"><summary><div><h3>Conv2D Kernels</h3></div><p><b>1.87×</b> faster on deeper layers with Winograd</p></summary><div class="more solo"><div><p class="lead">Direct, im2col + GEMM and Winograd</p><br><ul><li>Wrote 3x3 convolution three ways (direct, <b>im2col + GEMM</b>, <b>Winograd</b>) and compared them on five layer sizes: Winograd is up to 1.87x faster on deep layers, direct wins on the first layer.</li><li>Tested merging convolution, bias and <b>ReLU</b> into one step: <b>1.72x</b> faster on large outputs, no gain on deeper layers.</li><li>Used <b>C++ templates</b> so the plain and SIMD versions share one piece of code; every output is checked against a simple reference.</li></ul><p class="stack">C++17 templates, ARM NEON, im2col, Winograd F(2x2, 3x3)</p><a class="text" href="https://github.com/SritarunLakkaraju/conv2d-kernels-cpp" target="_blank" rel="noopener">conv2d-kernels-cpp on GitHub</a></div></div></details><details class="row" data-t="sys ml"><summary><div><h3>INT8 Quantised Kernels and Post-Training Quantisation</h3></div><p><b>3.7×</b> the speed of my 32-bit version</p></summary><div class="more solo"><div><ul><li>Wrote an <b>8-bit integer</b> matrix multiply on ARM's <b>SDOT</b> instruction: <b>405.9 GOPS</b> on one core (3.7x the float version) and <b>2.14 TOPS</b> on 11 threads.</li><li><b>Quantised</b> the MNIST CNN to 8-bit after training: accuracy stayed at <b>98.73%</b>, 99.9% of predictions matched the original, and the model shrank from <b>808 KB to 203 KB</b>.</li><li>Showed that 8-bit is not always faster: without SDOT the kernel was <b>2.8x slower</b> than float, and the small network got only 1.2x faster overall.</li></ul><p class="stack">C++17, ARM NEON SDOT, OpenMP, PyTorch, INT8 quantisation</p><a class="text" href="https://github.com/SritarunLakkaraju/int8-quantized-kernels-cpp" target="_blank" rel="noopener">int8-quantized-kernels-cpp on GitHub</a></div></div></details><details class="row" data-t="sys ml"><summary><div><h3>Transformer Kernels</h3></div><p><b>24×</b> faster attention than naive loops</p></summary><div class="more solo"><div><p class="lead">Softmax, LayerNorm and Attention</p><br><ul><li>Wrote fast <b>NEON</b> versions of softmax, LayerNorm and <b>multi-head attention</b>: softmax runs <b>3.3-3.5x</b> and LayerNorm <b>3.9-8.3x</b> faster than the plain versions.</li><li>Attention at length 1024 runs in <b>21.4 ms</b> vs 507 ms for simple loops; working in tiles cuts memory at length 4096 from <b>64 MB to 4 MB</b> with no slowdown.</li><li>Tested numerical stability: the textbook softmax gives NaN on large inputs, while my two-pass LayerNorm stays within 5.1e-4 of float64.</li></ul><p class="stack">C++17, ARM NEON, OpenMP, multi-head attention</p><a class="text" href="https://github.com/SritarunLakkaraju/transformer-kernels-cpp" target="_blank" rel="noopener">transformer-kernels-cpp on GitHub</a></div></div></details><details class="row" data-t="ml"><summary><div><h3>Smart Traffic Control</h3></div><p><b>4</b> kinds of vehicle counted in traffic video</p></summary><div class="more solo"><div><p class="lead">Vehicle Counting with YOLOv4</p><br><ul><li>Built a <b>YOLOv4</b> + <b>OpenCV</b> app that counts cars, buses, trucks and bikes in traffic videos and turns the signal green when there are more than 10 vehicles.</li><li>Kept only confident detections (above 0.7) and removed duplicate boxes, so each vehicle is counted once per frame.</li></ul><p class="stack">Python, OpenCV, YOLOv4, NumPy</p><a class="text" href="https://github.com/SritarunLakkaraju/trafficsystems" target="_blank" rel="noopener">trafficsystems on GitHub</a></div></div></details><details class="row" data-t="ml"><summary><div><h3>3D Scene Reconstruction from Unposed Photos</h3></div><p><b>2–3</b> unposed photos to a 3D point cloud</p></summary><div class="more solo"><div><ul><li>Built a pipeline on the <b>MASt3R</b> model that turns 2-3 ordinary photos into a coloured <b>3D point cloud</b>.</li><li>It lines up the photos, removes noise, works out where each camera was, and writes a PDF report for each scene automatically.</li></ul><p class="stack">Python, PyTorch, MASt3R / DUSt3R (ViT-Large), Google Colab</p><a class="text" href="https://github.com/SritarunLakkaraju/mast3r-reconstruction" target="_blank" rel="noopener">mast3r-reconstruction on GitHub</a></div></div></details></div>
+</div></section>
 
-<main id="main">
-
-<section class="block" id="about" aria-labelledby="about-title">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">02</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">02</span> / 09</span><span class="status"><i></i>About me</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">About me</span>
-      <h2 id="about-title" class="split"><span class="w"><span style="--wi:0">I</span></span> <span class="w"><span style="--wi:1">build</span></span> <span class="w"><span style="--wi:2">things,</span></span> <span class="w"><span style="--wi:3">then</span></span> <span class="w"><span style="--wi:4">I</span></span> <span class="w"><span style="--wi:5">prove</span></span> <span class="w"><span style="--wi:6">they</span></span> <span class="w"><span style="--wi:7">work.</span></span></h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-text" data-reveal>
-        <p class="big">I’m Sritarun, an M.Tech student in AI and Data Science who works across the stack, from LLM agents down to SIMD kernels.</p>
-        <p>I’m studying at <b>Mahindra University, Hyderabad</b> (2025–2027). Before that I completed a <b>B.Tech in Computer Science and Engineering</b> at MVSR Engineering College (Osmania University) and a micro-credit programme in Computer Science at <b>Daksh Gurukul, IIT Guwahati</b>.</p>
-        <p>Most of my recent work is <b>AI engineering</b>: tool-calling agents on Google ADK, LangGraph and CrewAI, hybrid-retrieval RAG measured on labelled evals, and guards that stop a model from inventing numbers. I also build <b>complete products</b>: React and Flutter front ends, FastAPI and Firebase back ends, and the tests and data layer between them.</p>
-        <p>Underneath that, I like knowing how things run on the metal. I wrote a series of five <b>C++17 projects</b> that build on each other, from a matrix multiply that reaches 693 GFLOPS on 11 cores to a small inference engine that matches PyTorch on all 10,000 MNIST test images.</p>
-        <p>What ties it together is a habit: <b>I measure what I build</b>, report the misses as well as the wins, and write things down clearly enough that someone else can reproduce them.</p>
-      </div>
-      <dl class="facts" data-reveal>
-        <div class="fact"><dt>Studying</dt><dd>M.Tech, AI &amp; Data Science · Mahindra University, Hyderabad</dd></div>
-        <div class="fact"><dt>Graduating</dt><dd>2027</dd></div>
-        <div class="fact"><dt>Focus</dt><dd>LLM agents &amp; RAG · full-stack &amp; mobile · C++ performance · ML &amp; vision</dd></div>
-        <div class="fact"><dt>Hackathons</dt><dd>HackWithHyderabad 3.0 · Razorpay Buildathon</dd></div>
-        <div class="fact"><dt>Languages</dt><dd>Python, C++, SQL, Dart, JavaScript, C</dd></div>
-        <div class="fact"><dt>Open to</dt><dd>18 kinds of role, from GenAI engineer to C++ developer. <a href="#resumes" style="color:var(--lime)">See resumes</a></dd></div>
-      </dl>
-    </div>
-    <div class="principles"><div class="principle" data-track="ai" data-reveal style="--i:0"><span class="num">01</span><h3>Measure it</h3><p>Every agent is scored on a labelled eval set, and every kernel is checked against a reference in the same run that times it.</p></div><div class="principle" data-track="web" data-reveal style="--i:1"><span class="num">02</span><h3>Report honestly</h3><p>My support bot scores 100% on tuned scripts and 46.7% on held-out messages. I publish both, plus where it fails safely.</p></div><div class="principle" data-track="sys" data-reveal style="--i:2"><span class="num">03</span><h3>Deterministic where it counts</h3><p>Money in integer paise, seeded data, byte-identical reruns and golden tests, so a result can be reproduced, not just shown.</p></div><div class="principle" data-track="ml" data-reveal style="--i:3"><span class="num">04</span><h3>Never trust a number blindly</h3><p>LLMs narrate; they don&#x27;t compute. Guards check every figure a model writes against the data it was given.</p></div></div>
+<section class="band" id="about" aria-labelledby="about-t" style="padding-top:20px"><div class="wrap">
+  <div class="about">
+    <div><h2 id="about-t">I like knowing why something works</h2>
+      <p class="lead">I’m Sritarun, an M.Tech student in Hyderabad. Most of my recent work is AI engineering: agents, search over documents, and checks that stop a model from inventing numbers.</p>
+      <p>I build the rest of the product too: React and Flutter front ends, FastAPI and Firebase behind them, and the tests in between. When I want to know what’s really happening underneath, I write it in C++ and time it.</p>
+      <p style="margin-top:20px;max-width:38em">I also report what didn’t work. My support bot scored 100% on the messages I practised with and 46.7% on new ones, and both numbers are in the project notes. Seven of its eight misses were safe handoffs to a person.</p></div>
+    <ol class="time"><li><span>2025 to 2027 (Expected)</span><h3>Mahindra University, Hyderabad</h3><p>Master of Technology in Artificial Intelligence and Data Science</p></li><li><span>2024 to 2025</span><h3>Daksh Gurukul, IIT Guwahati</h3><p>Micro-credit Program in Computer Science and Engineering</p></li><li><span>2019 to 2023</span><h3>MVSR Engineering College (Osmania University), Hyderabad</h3><p>Bachelor of Technology in Computer Science and Engineering</p></li></ol>
   </div>
-</section>
+  <div class="tools"><div><h3>LLMs &amp; agents</h3><p>Google ADK, LangGraph, CrewAI, tool calling, multi-agent design, structured JSON output, guardrails, text-to-SQL, Gemini API, Claude API, Groq</p></div><div><h3>RAG &amp; search</h3><p>hybrid BM25 + vector retrieval, Reciprocal Rank Fusion, reranking, HNSW, FAISS, Chroma, TF-IDF, recall@k, MRR</p></div><div><h3>Backend</h3><p>FastAPI, Pydantic, REST APIs, Server-Sent Events, OpenAPI, asyncio, pytest, golden regression tests</p></div><div><h3>Frontend &amp; mobile</h3><p>React, Vite, Tailwind CSS, Flutter (Material 3), Dart, Riverpod, fl_chart, Firebase Auth, Cloud Firestore</p></div><div><h3>C++ &amp; performance</h3><p>C++17, templates, ARM NEON (incl. SDOT), OpenMP, cache tiling, operand packing, GEMM, Winograd, im2col, profiling</p></div><div><h3>ML &amp; vision</h3><p>PyTorch, CNNs, transformers, INT8 quantisation, scikit-learn, OpenCV, YOLO, MASt3R / DUSt3R, NumPy, pandas</p></div><div><h3>Data</h3><p>SQL, PostgreSQL, SQLite, DuckDB, Cloud Firestore rules, synthetic data generation, data validation</p></div><div><h3>Tools</h3><p>Git, GitHub, Linux, macOS, Make, clang, Docker (basic), Jupyter, Google Colab, Streamlit, VS Code</p></div><div><h3>Evaluation</h3><p>precision, recall, F1, top-k accuracy, MRR, ground-truth labelling, held-out sets, honest reporting of misses</p></div></div>
+  <h3 class="sub">Certificates</h3>
+  <div class="pairs"><div><h3>Claude Code in Action</h3><p>Anthropic, via Coursera. Agentic workflows, tool calling, context management and AI-assisted code review. <a href="https://www.coursera.org/account/accomplishments/verify/V98HZKUGWJST" target="_blank" rel="noopener">Verify</a></p></div><div><h3>The Complete Python Bootcamp: Zero to Hero in Python</h3><p>Udemy</p></div><div><h3>RDBMS PostgreSQL Training</h3><p>Spoken Tutorial Project, IIT Bombay</p></div><div><h3>Database Programming with SQL</h3><p>Oracle Academy</p></div><div><h3>Arduino Training</h3><p>Spoken Tutorial Project, IIT Bombay</p></div></div>
+</div></section>
 
-<section class="block" id="skills" aria-labelledby="skills-title">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">03</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">03</span> / 09</span><span class="status"><i></i>Toolbox</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">Toolbox</span>
-      <h2 id="skills-title" class="split"><span class="w"><span style="--wi:0">What</span></span> <span class="w"><span style="--wi:1">I</span></span> <span class="w"><span style="--wi:2">work</span></span> <span class="w"><span style="--wi:3">with</span></span></h2>
-      <p>Drawn from my resumes and projects, grouped by the kind of work.</p>
-    </div>
-    <div class="skills"><div class="skill" data-track="ai" data-reveal style="--i:0"><h3>LLMs &amp; agents</h3><div class="tags"><span class="tag">Google ADK</span><span class="tag">LangGraph</span><span class="tag">CrewAI</span><span class="tag">tool calling</span><span class="tag">multi-agent design</span><span class="tag">structured JSON output</span><span class="tag">guardrails</span><span class="tag">text-to-SQL</span><span class="tag">Gemini API</span><span class="tag">Claude API</span><span class="tag">Groq</span></div></div><div class="skill" data-track="ai" data-reveal style="--i:1"><h3>RAG &amp; search</h3><div class="tags"><span class="tag">hybrid BM25 + vector retrieval</span><span class="tag">Reciprocal Rank Fusion</span><span class="tag">reranking</span><span class="tag">HNSW</span><span class="tag">FAISS</span><span class="tag">Chroma</span><span class="tag">TF-IDF</span><span class="tag">recall@k</span><span class="tag">MRR</span></div></div><div class="skill" data-track="web" data-reveal style="--i:2"><h3>Backend</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">REST APIs</span><span class="tag">Server-Sent Events</span><span class="tag">OpenAPI</span><span class="tag">asyncio</span><span class="tag">pytest</span><span class="tag">golden regression tests</span></div></div><div class="skill" data-track="web" data-reveal style="--i:0"><h3>Frontend &amp; mobile</h3><div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">Flutter (Material 3)</span><span class="tag">Dart</span><span class="tag">Riverpod</span><span class="tag">fl_chart</span><span class="tag">Firebase Auth</span><span class="tag">Cloud Firestore</span></div></div><div class="skill" data-track="sys" data-reveal style="--i:1"><h3>C++ &amp; performance</h3><div class="tags"><span class="tag">C++17</span><span class="tag">templates</span><span class="tag">ARM NEON (incl. SDOT)</span><span class="tag">OpenMP</span><span class="tag">cache tiling</span><span class="tag">operand packing</span><span class="tag">GEMM</span><span class="tag">Winograd</span><span class="tag">im2col</span><span class="tag">profiling</span></div></div><div class="skill" data-track="ml" data-reveal style="--i:2"><h3>ML &amp; vision</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">CNNs</span><span class="tag">transformers</span><span class="tag">INT8 quantisation</span><span class="tag">scikit-learn</span><span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">MASt3R / DUSt3R</span><span class="tag">NumPy</span><span class="tag">pandas</span></div></div><div class="skill" data-track="web" data-reveal style="--i:0"><h3>Data</h3><div class="tags"><span class="tag">SQL</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">DuckDB</span><span class="tag">Cloud Firestore rules</span><span class="tag">synthetic data generation</span><span class="tag">data validation</span></div></div><div class="skill" data-track="sys" data-reveal style="--i:1"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Linux</span><span class="tag">macOS</span><span class="tag">Make</span><span class="tag">clang</span><span class="tag">Docker (basic)</span><span class="tag">Jupyter</span><span class="tag">Google Colab</span><span class="tag">Streamlit</span><span class="tag">VS Code</span></div></div><div class="skill" data-track="ml" data-reveal style="--i:2"><h3>Evaluation</h3><div class="tags"><span class="tag">precision</span><span class="tag">recall</span><span class="tag">F1</span><span class="tag">top-k accuracy</span><span class="tag">MRR</span><span class="tag">ground-truth labelling</span><span class="tag">held-out sets</span><span class="tag">honest reporting of misses</span></div></div></div>
-  </div>
-</section>
-
-<section class="block pinned" id="pipeline" aria-labelledby="pipe-title">
-  <div class="pin">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">04</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">04</span> / 09</span><span class="status"><i></i>One system, step by step</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">One system, step by step</span>
-      <h2 id="pipe-title" class="split"><span class="w"><span style="--wi:0">A</span></span> <span class="w"><span style="--wi:1">question’s</span></span> <span class="w"><span style="--wi:2">path,</span></span> <span class="w"><span style="--wi:3">drawn</span></span> <span class="w"><span style="--wi:4">as</span></span> <span class="w"><span style="--wi:5">you</span></span> <span class="w"><span style="--wi:6">scroll</span></span></h2>
-      <p>My agentic RAG assistant, from a student’s question to a cited answer. Every number here is from its evaluation on a synthetic, seeded corpus.</p>
-    </div>
-    <div class="pipe-stage">
-      <div class="pipe-readout caps" aria-hidden="true"><span>questions evaluated <b class="q-count">362</b> / 362</span><span>p95 latency, offline <b>3.47 ms</b></span></div>
-      <svg class="pipe-svg" viewBox="0 0 1220 440" role="img" aria-label="How the agentic RAG assistant answers: question, glossary rewrite, hybrid search, ADK agent, cited answer.">
-        <g class="stars" fill="#1f1a17"><circle cx="0" cy="0" r="1.3" opacity="0.12"/><circle cx="173" cy="97" r="0.7" opacity="0.49"/><circle cx="346" cy="194" r="0.7" opacity="0.46"/><circle cx="519" cy="291" r="0.7" opacity="0.43"/><circle cx="692" cy="388" r="0.7" opacity="0.40"/><circle cx="865" cy="25" r="0.7" opacity="0.37"/><circle cx="1038" cy="122" r="0.7" opacity="0.34"/><circle cx="11" cy="219" r="1.3" opacity="0.31"/><circle cx="184" cy="316" r="0.7" opacity="0.28"/><circle cx="357" cy="413" r="0.7" opacity="0.25"/><circle cx="530" cy="50" r="0.7" opacity="0.22"/><circle cx="703" cy="147" r="0.7" opacity="0.19"/><circle cx="876" cy="244" r="0.7" opacity="0.16"/><circle cx="1049" cy="341" r="0.7" opacity="0.13"/><circle cx="22" cy="438" r="1.3" opacity="0.50"/><circle cx="195" cy="75" r="0.7" opacity="0.47"/><circle cx="368" cy="172" r="0.7" opacity="0.44"/><circle cx="541" cy="269" r="0.7" opacity="0.41"/><circle cx="714" cy="366" r="0.7" opacity="0.38"/><circle cx="887" cy="3" r="0.7" opacity="0.35"/><circle cx="1060" cy="100" r="0.7" opacity="0.32"/><circle cx="33" cy="197" r="1.3" opacity="0.29"/><circle cx="206" cy="294" r="0.7" opacity="0.26"/><circle cx="379" cy="391" r="0.7" opacity="0.23"/><circle cx="552" cy="28" r="0.7" opacity="0.20"/><circle cx="725" cy="125" r="0.7" opacity="0.17"/><circle cx="898" cy="222" r="0.7" opacity="0.14"/><circle cx="1071" cy="319" r="0.7" opacity="0.51"/><circle cx="44" cy="416" r="1.3" opacity="0.48"/><circle cx="217" cy="53" r="0.7" opacity="0.45"/><circle cx="390" cy="150" r="0.7" opacity="0.42"/><circle cx="563" cy="247" r="0.7" opacity="0.39"/><circle cx="736" cy="344" r="0.7" opacity="0.36"/><circle cx="909" cy="441" r="0.7" opacity="0.33"/><circle cx="1082" cy="78" r="0.7" opacity="0.30"/><circle cx="55" cy="175" r="1.3" opacity="0.27"/><circle cx="228" cy="272" r="0.7" opacity="0.24"/><circle cx="401" cy="369" r="0.7" opacity="0.21"/><circle cx="574" cy="6" r="0.7" opacity="0.18"/><circle cx="747" cy="103" r="0.7" opacity="0.15"/><circle cx="920" cy="200" r="0.7" opacity="0.12"/><circle cx="1093" cy="297" r="0.7" opacity="0.49"/><circle cx="66" cy="394" r="1.3" opacity="0.46"/><circle cx="239" cy="31" r="0.7" opacity="0.43"/><circle cx="412" cy="128" r="0.7" opacity="0.40"/><circle cx="585" cy="225" r="0.7" opacity="0.37"/><circle cx="758" cy="322" r="0.7" opacity="0.34"/><circle cx="931" cy="419" r="0.7" opacity="0.31"/><circle cx="1104" cy="56" r="0.7" opacity="0.28"/><circle cx="77" cy="153" r="1.3" opacity="0.25"/><circle cx="250" cy="250" r="0.7" opacity="0.22"/><circle cx="423" cy="347" r="0.7" opacity="0.19"/><circle cx="596" cy="444" r="0.7" opacity="0.16"/><circle cx="769" cy="81" r="0.7" opacity="0.13"/><circle cx="942" cy="178" r="0.7" opacity="0.50"/><circle cx="1115" cy="275" r="0.7" opacity="0.47"/><circle cx="88" cy="372" r="1.3" opacity="0.44"/><circle cx="261" cy="9" r="0.7" opacity="0.41"/><circle cx="434" cy="106" r="0.7" opacity="0.38"/><circle cx="607" cy="203" r="0.7" opacity="0.35"/></g><path d="M110 300 C 235.0 300, 235.0 150, 360 150" class="ghost-path"/><path d="M360 150 C 490.0 150, 490.0 300, 620 300" class="ghost-path"/><path d="M620 300 C 750.0 300, 750.0 150, 880 150" class="ghost-path"/><path d="M880 150 C 995.0 150, 995.0 300, 1110 300" class="ghost-path"/><path d="M110 300 C 235.0 300, 235.0 150, 360 150" class="ink" pathLength="1" data-leg="0"/><path d="M360 150 C 490.0 150, 490.0 300, 620 300" class="ink" pathLength="1" data-leg="1"/><path d="M620 300 C 750.0 300, 750.0 150, 880 150" class="ink" pathLength="1" data-leg="2"/><path d="M880 150 C 995.0 150, 995.0 300, 1110 300" class="ink" pathLength="1" data-leg="3"/><g class="node" data-node="0" transform="translate(110 300)"><circle r="30" class="halo"/><circle r="9" class="dot"/><text y="62" class="nl">Question</text><text y="82" class="ns">“How many units do I need to pass out in mech?”</text></g><g class="node" data-node="1" transform="translate(360 150)"><circle r="30" class="halo"/><circle r="9" class="dot"/><text y="-50" class="nl">Glossary rewrite</text><text y="-30" class="ns">slang → official terms</text></g><g class="node" data-node="2" transform="translate(620 300)"><circle r="30" class="halo"/><circle r="9" class="dot"/><text y="62" class="nl">Hybrid search</text><text y="82" class="ns">BM25 + vectors → RRF → rerank</text></g><g class="node" data-node="3" transform="translate(880 150)"><circle r="30" class="halo"/><circle r="9" class="dot"/><text y="-50" class="nl">ADK agent</text><text y="-30" class="ns">search_docs · fetch_document · calculator</text></g><g class="node" data-node="4" transform="translate(1110 300)"><circle r="30" class="halo"/><circle r="9" class="dot"/><text y="62" class="nl">Cited answer</text><text y="82" class="ns">or “not found”</text></g>
-        <g class="packet" transform="translate(110 300)"><circle r="14" class="pk-halo"/><circle r="5" class="pk"/></g>
-      </svg>
-      <ol class="legs"><li class="leg" data-i="0"><span class="caps leg-n">Step 1 / 4</span><h3>Rewrite</h3><p>Students write the way they talk. A glossary maps that slang to the regulations’ own terms before anything is searched.</p><span class="caps leg-stat">recall@5 0.882 → 0.997</span></li><li class="leg" data-i="1"><span class="caps leg-n">Step 2 / 4</span><h3>Retrieve</h3><p>BM25 and vector search each return 30 candidates. Reciprocal Rank Fusion merges the two lists without comparing raw scores, then a reranker orders the hits.</p><span class="caps leg-stat">225 documents indexed</span></li><li class="leg" data-i="2"><span class="caps leg-n">Step 3 / 4</span><h3>Act</h3><p>An agent running in Google ADK’s real runtime calls three tools. Offline it is a deterministic planner; with an API key, Gemini.</p><span class="caps leg-stat">3 tools · 0 API keys needed</span></li><li class="leg" data-i="3"><span class="caps leg-n">Step 4 / 4</span><h3>Answer</h3><p>It answers with a citation, or says “not found” instead of guessing. Scored on 362 labelled questions.</p><span class="caps leg-stat">98.3% answers · 99.7% citations</span></li></ol>
-      <div class="leg-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    </div>
-  </div>
-  </div>
-</section>
-
-<section class="block pinned" id="reel" aria-labelledby="reel-title">
-  <div class="pin">
-    <div class="container reel-head">
-      <span class="ghost" aria-hidden="true" data-parallax="-0.12">05</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">05</span> / 09</span><span class="status"><i></i>Build log</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">Build log</span>
-      <h2 id="reel-title" class="split"><span class="w"><span style="--wi:0">Real</span></span> <span class="w"><span style="--wi:1">screens</span></span> <span class="w"><span style="--wi:2">from</span></span> <span class="w"><span style="--wi:3">my</span></span> <span class="w"><span style="--wi:4">repos</span></span></h2>
-    </div>
-      <div class="reel-count caps" aria-hidden="true"><span class="rc-i">01</span> / 06<span class="rc-bar"><i></i></span></div>
-    </div>
-    <ol class="reel-track"><li class="frame" data-track="web"><figure><div class="frame-img"><img src="demos/ledgerlock.webp" width="1160" height="780" loading="lazy" alt="LedgerLock dashboard: 300 orders reconciled, 96.9% auto-matched, 12 flagged, 0 false matches."><span class="frame-tag caps">Full-stack &amp; mobile</span></div><figcaption><span class="caps frame-n">01</span><span><b>LedgerLock</b><small>Dashboard after a run</small><a class="caps" href="https://github.com/SritarunLakkaraju/ledgerlock" target="_blank" rel="noopener">ledgerlock ↗</a></span></figcaption></figure></li><li class="frame" data-track="ai"><figure><div class="frame-img"><img src="demos/rag.webp" width="820" height="370" loading="lazy" alt="The assistant answers that Mechanical Engineering requires 170 credits and cites the source document, using search then fetch."><span class="frame-tag caps">AI agents &amp; RAG</span></div><figcaption><span class="caps frame-n">02</span><span><b>Agentic RAG Assistant on Google ADK</b><small>Answer with a citation</small><a class="caps" href="https://github.com/SritarunLakkaraju/agentic-rag-adk" target="_blank" rel="noopener">agentic-rag-adk ↗</a></span></figcaption></figure></li><li class="frame" data-track="ai"><figure><div class="frame-img"><img src="demos/support.webp" width="420" height="560" loading="lazy" alt="Chat: a price answer, an order status for QF-1001, then a handoff to staff for a question the bot was unsure about."><span class="frame-tag caps">AI agents &amp; RAG</span></div><figcaption><span class="caps frame-n">03</span><span><b>Customer Support Agent for a Small Business</b><small>Hands off when unsure</small><a class="caps" href="https://github.com/SritarunLakkaraju/support-agent-langgraph" target="_blank" rel="noopener">support-agent-langgraph ↗</a></span></figcaption></figure></li><li class="frame" data-track="ai"><figure><div class="frame-img"><img src="demos/invoice-review.webp" width="850" height="420" loading="lazy" alt="Review queue with six open invoices; one flagged because the total does not equal subtotal plus tax, one for a wrong GSTIN check digit."><span class="frame-tag caps">AI agents &amp; RAG</span></div><figcaption><span class="caps frame-n">04</span><span><b>Event-driven Invoice Intelligence Pipeline</b><small>Human review queue</small><a class="caps" href="https://github.com/SritarunLakkaraju/invoice-intelligence-pipeline" target="_blank" rel="noopener">invoice-intelligence-pipeline ↗</a></span></figcaption></figure></li><li class="frame" data-track="ai"><figure><div class="frame-img"><img src="demos/crewai-weekly-revenue.webp" width="840" height="384" loading="lazy" alt="Line chart of weekly revenue from August to October, generated by the CrewAI report."><span class="frame-tag caps">AI agents &amp; RAG</span></div><figcaption><span class="caps frame-n">05</span><span><b>CrewAI Weekly Business Report on a SQL Warehouse</b><small>Chart written by the crew</small><a class="caps" href="https://github.com/SritarunLakkaraju/crewai-bigquery-reports" target="_blank" rel="noopener">crewai-bigquery-reports ↗</a></span></figcaption></figure></li><li class="frame" data-track="ai"><figure><div class="frame-img"><img src="demos/hnsw-recall-qps.webp" width="975" height="585" loading="lazy" alt="Recall@10 versus queries per second on 20,000 128-d vectors for brute force, my HNSW at M 8, 16 and 32, FAISS HNSW, FAISS IVF and Chroma."><span class="frame-tag caps">AI agents &amp; RAG</span></div><figcaption><span class="caps frame-n">06</span><span><b>Vector Search from Scratch</b><small>Recall vs speed, from the repo&#x27;s results</small><a class="caps" href="https://github.com/SritarunLakkaraju/hnsw-vector-search" target="_blank" rel="noopener">hnsw-vector-search ↗</a></span></figcaption></figure></li></ol>
-  </div>
-</section>
-
-<section class="block" id="work" aria-labelledby="work-title">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">06</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">06</span> / 09</span><span class="status"><i></i>Selected work</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">Selected work</span>
-      <h2 id="work-title" class="split"><span class="w"><span style="--wi:0">All</span></span> <span class="w"><span style="--wi:1">17</span></span> <span class="w"><span style="--wi:2">projects</span></span></h2>
-      <p>Each has a headline number and a “how it works” drawer with the details. Filter by track, or open any screenshot to enlarge it.</p>
-    </div>
-    <div class="filters" role="group" aria-label="Filter projects by track"><button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="n">17</span></button><button class="chip" type="button" data-filter="ai" data-track="ai" aria-pressed="false"><span class="sw"></span>AI agents &amp; RAG <span class="n">8</span></button><button class="chip" type="button" data-filter="web" data-track="web" aria-pressed="false"><span class="sw"></span>Full-stack &amp; mobile <span class="n">3</span></button><button class="chip" type="button" data-filter="sys" data-track="sys" aria-pressed="false"><span class="sw"></span>C++ &amp; systems <span class="n">5</span></button><button class="chip" type="button" data-filter="ml" data-track="ml" aria-pressed="false"><span class="sw"></span>ML &amp; vision <span class="n">6</span></button></div>
-    <p id="filter-status" class="sr-only" aria-live="polite"></p>
-    <div class="projects">
-      <article class="project wide" data-track="web" data-tracks="web ai" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="two"><button class="shot" type="button" data-caption="LedgerLock: Dashboard after a run" aria-label="Enlarge screenshot: Dashboard after a run"><span class="px" data-parallax="0.06"><img src="demos/ledgerlock.webp" width="1160" height="780" loading="lazy" alt="LedgerLock dashboard: 300 orders reconciled, 96.9% auto-matched, 12 flagged, 0 false matches."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button><button class="shot" type="button" data-caption="LedgerLock: Every exception explains itself" aria-label="Enlarge screenshot: Every exception explains itself"><span class="px" data-parallax="0.06"><img src="demos/ledgerlock-exception.webp" width="1280" height="800" loading="lazy" alt="Exception drawer for a payment missing in the bank, with the rule that fired and the settlement rows behind it."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button></div><p class="cap">Screens from a local run on a fresh seed (96.9% matched); seed 42 gives the 96.7% quoted below. All data is synthetic and seeded.</p></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="web">Full-stack &amp; mobile</span><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge event">Built at Razorpay Buildathon</span><span class="badge synth">synthetic, seeded data</span></div>
-          <h3>LedgerLock</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Three-Way Payment Settlement Reconciler</p>
-          <div class="metric"><b>0</b><span>false matches on 300 seeded orders</span></div>
-          <p class="desc">Built at the <b>Razorpay Buildathon</b>: matches a shop's orders, Razorpay payouts and bank statement to find missing or mismatched payments.</p>
-          <details><summary>How it works (6 more)</summary><ul><li>Wrote clear matching rules, with money kept in whole paise to avoid rounding errors. On 300 test orders it matches <b>96.7%</b> automatically with <b>0 wrong matches</b>.</li><li>Used the <b>LLM</b> only to explain problems, never to calculate; if its reply contains a number that is not in the data, a fixed template is used instead.</li><li>Every unmatched payment gets a <b>reason code</b>, the evidence, and a plain-English next step, so finance staff can understand it without reading code.</li><li>Wrote <b>51 pytest tests</b> covering money math and all 11 error types, and exposed it through a <b>FastAPI</b> REST API and a React UI.</li><li>Made results <b>repeatable</b>: one command (make demo SEED=42) rebuilds the same data and the same numbers, checked by a regression test.</li><li>Wrote a test-data generator for orders, payouts and bank rows with 11 kinds of planted errors (late refunds, duplicates, rounding); the same seed gives the same files.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">pytest</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Claude API</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/ledgerlock" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">ledgerlock</span>
-          </div>
-        </div>
-      </article>
-      <article class="project wide" data-track="ai" data-tracks="ai" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><button class="shot" type="button" data-caption="Agentic RAG Assistant on Google ADK: Answer with a citation" aria-label="Enlarge screenshot: Answer with a citation"><span class="px" data-parallax="0.06"><img src="demos/rag.webp" width="820" height="370" loading="lazy" alt="The assistant answers that Mechanical Engineering requires 170 credits and cites the source document, using search then fetch."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button><p class="cap">Scored on a seeded synthetic corpus of 225 documents.</p></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge synth">synthetic, seeded data</span></div>
-          <h3>Agentic RAG Assistant on Google ADK</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>98.3%</b><span>answer accuracy on 362 labelled questions</span></div>
-          <p class="desc">Built a regulations Q&amp;A assistant on <b>Google ADK</b> that searches documents and answers with its source, or says "not found"; it runs with <b>Gemini</b> or fully offline.</p>
-          <details><summary>How it works (2 more)</summary><ul><li>Combined keyword (<b>BM25</b>) and <b>vector search</b> with a jargon glossary: on 362 test questions, recall on casual questions rose from <b>0.88 to 0.997</b>, with <b>98.3%</b> correct answers.</li><li>Reached <b>98.3% correct answers</b> and 99.7% correct citations, with 18 pytest tests that check every change; served with <b>FastAPI</b>.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">Google ADK</span><span class="tag">Gemini API</span><span class="tag">FastAPI</span><span class="tag">BM25</span><span class="tag">vector search</span><span class="tag">pytest</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/agentic-rag-adk" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">agentic-rag-adk</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ai" data-tracks="ai web" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="flow" role="img" aria-label="Extractor then Briefing then Live coach then Learning"><div class="node">Extractor<small>calls &amp; emails</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Briefing<small>cited pre-call brief</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Live coach<small>objections, SSE</small></div><span class="arrow" aria-hidden="true"></span><div class="node hi">Learning<small>what wins</small></div></div><p class="cap">How the four agents hand work to each other.</p></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge track" data-track="web">Full-stack &amp; mobile</span><span class="badge event">Built at HackWithHyderabad 3.0</span></div>
-          <h3>DealMind</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Deal-Intelligence Agent with Long-Term Memory</p>
-          <div class="metric"><b>4</b><span>cooperating agents with long-term memory</span></div>
-          <p class="desc">Built a sales assistant at <b>HackWithHyderabad 3.0</b> that remembers every call and email in a deal, writes a pre-call brief, gives live tips, and learns which tactics win.</p>
-          <details><summary>How it works (6 more)</summary><ul><li>Split the work across four <b>AI agents</b> with a <b>FastAPI</b> backend and a <b>React</b> front end; the brief runs its memory lookups in parallel.</li><li>Kept separate memory for each deal, each sales rep and the team. Feedback and closed deals update the team playbook, so later advice gets better.</li><li>Used <b>RAG</b>: three memory searches run in parallel with <b>asyncio</b> and feed the LLM, so every point in the brief links back to its source.</li><li>Made <b>LLM</b> output reliable with <b>JSON mode</b>, <b>Pydantic</b> checks, one repair attempt, a backup model and a safe default; made-up citations are removed.</li><li>Handled failures: failed saves wait in <b>SQLite</b> and retry at startup, re-uploads never create duplicates, and emails and phone numbers are removed before storage.</li><li>Made failures easy to spot: the app shows whether the memory service is connected and, if not, why, so users can tell what is wrong.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">SQLite</span><span class="tag">Groq LLMs</span><span class="tag">Hindsight memory</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/dealmind" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">dealmind</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ai" data-tracks="ai" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><figure class="chart" style="margin:0"><figcaption class="chart-title">Brief quality<small>12 synthetic deals, higher is better</small></figcaption><div class="bars"><div class="bar" style="--w:40.00%"><span class="lbl">No memory</span><span class="track" title="No memory: 0.40"><span class="fill"></span><span class="val">0.40</span></span></div><div class="bar hi" style="--w:100.00%"><span class="lbl">With vector memory</span><span class="track" title="With vector memory: 1.00"><span class="fill"></span><span class="val inside">1.00</span></span></div></div></figure></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge synth">synthetic, seeded data</span></div>
-          <h3>DealMind v2</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Sales Agent on LangGraph</p>
-          <div class="metric"><b>0.40 → 1.00</b><span>brief quality with vector memory</span></div>
-          <p class="desc">Rebuilt DealMind on <b>LangGraph</b> with automatic retries, a <b>human approval</b> step before tactics are saved, and checkpoints so runs can pause and resume.</p>
-          <details><summary>How it works (1 more)</summary><ul><li>Added <b>vector memory</b> per deal, rep and team: brief quality on 12 test deals rose from <b>0.40 to 1.00</b>, and a crashed run picks up where it stopped.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">SQLite checkpointer</span><span class="tag">vector memory</span><span class="tag">FastAPI</span><span class="tag">Pydantic</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/dealmind-langgraph" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">dealmind-langgraph</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ai" data-tracks="ai" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><button class="shot tall" type="button" data-caption="Customer Support Agent for a Small Business: Hands off when unsure" aria-label="Enlarge screenshot: Hands off when unsure"><span class="px" data-parallax="0.06"><img src="demos/support.webp" width="420" height="560" loading="lazy" alt="Chat: a price answer, an order status for QF-1001, then a handoff to staff for a question the bot was unsure about."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge synth">synthetic, seeded data</span></div>
-          <h3>Customer Support Agent for a Small Business</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>46.7%</b><span>on held-out messages, misses handed to staff</span></div>
-          <p class="desc">Built a <b>LangGraph</b> support bot for a repair shop: answers FAQs, looks up orders, books slots without double-booking, and hands off to a person when unsure; works on web, Telegram and WhatsApp.</p>
-          <details><summary>How it works (1 more)</summary><ul><li>Tested it honestly: 100% on 60 practice messages but 46.7% on new ones, where 7 of 8 misses were safe handoffs, not wrong answers.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">Telegram / WhatsApp webhooks</span><span class="tag">SQLite</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/support-agent-langgraph" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">support-agent-langgraph</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ai" data-tracks="ai" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><button class="shot" type="button" data-caption="Event-driven Invoice Intelligence Pipeline: Human review queue" aria-label="Enlarge screenshot: Human review queue"><span class="px" data-parallax="0.06"><img src="demos/invoice-review.webp" width="850" height="420" loading="lazy" alt="Review queue with six open invoices; one flagged because the total does not equal subtotal plus tax, one for a wrong GSTIN check digit."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge synth">synthetic, seeded data</span></div>
-          <h3>Event-driven Invoice Intelligence Pipeline</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>12 / 12</b><span>planted errors caught, no false alarms</span></div>
-          <p class="desc">Built a pipeline that reads GST invoices, checks the fields with <b>Pydantic</b> and business rules (GSTIN, tax math), and sends unclear ones to a person for review.</p>
-          <details><summary>How it works (1 more)</summary><ul><li>On 120 test invoices: 100% field accuracy and <b>12/12 planted errors caught</b> with no false alarms; failed jobs are retried and never processed twice.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">Pydantic</span><span class="tag">FastAPI</span><span class="tag">pypdf</span><span class="tag">Pub/Sub-style queue</span><span class="tag">SQLite</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/invoice-intelligence-pipeline" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">invoice-intelligence-pipeline</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ai" data-tracks="ai" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><button class="shot" type="button" data-caption="CrewAI Weekly Business Report on a SQL Warehouse: Chart written by the crew" aria-label="Enlarge screenshot: Chart written by the crew"><span class="px" data-parallax="0.06"><img src="demos/crewai-weekly-revenue.webp" width="840" height="384" loading="lazy" alt="Line chart of weekly revenue from August to October, generated by the CrewAI report."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span><span class="badge synth">synthetic, seeded data</span></div>
-          <h3>CrewAI Weekly Business Report on a SQL Warehouse</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>43 / 43</b><span>report figures verified against SQL</span></div>
-          <p class="desc">Built a <b>CrewAI</b> team of AI agents (analyst, researcher, writer) that writes a weekly business report with charts from a <b>SQL</b> database; unsafe queries are blocked (6/6).</p>
-          <details><summary>How it works (1 more)</summary><ul><li>Every number in the report (43) is checked against the query results, and a made-up number is caught and fixed; text-to-SQL passes 50/50 test questions.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">CrewAI</span><span class="tag">text-to-SQL</span><span class="tag">DuckDB (BigQuery-compatible design)</span><span class="tag">matplotlib</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/crewai-bigquery-reports" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">crewai-bigquery-reports</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ai" data-tracks="ai" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><button class="shot" type="button" data-caption="Vector Search from Scratch: Recall vs speed, from the repo&#x27;s results" aria-label="Enlarge screenshot: Recall vs speed, from the repo&#x27;s results"><span class="px" data-parallax="0.06"><img src="demos/hnsw-recall-qps.webp" width="975" height="585" loading="lazy" alt="Recall@10 versus queries per second on 20,000 128-d vectors for brute force, my HNSW at M 8, 16 and 32, FAISS HNSW, FAISS IVF and Chroma."></span><span class="zoom" aria-hidden="true">click to enlarge</span></button></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ai">AI agents &amp; RAG</span></div>
-          <h3>Vector Search from Scratch</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">HNSW vs FAISS and Chroma</p>
-          <div class="metric"><b>~3 pts</b><span>recall gap to FAISS at the same M and ef</span></div>
-          <p class="desc">Built <b>HNSW</b> vector search from the research paper; on 20,000 vectors its accuracy stays within about 3 points of <b>FAISS</b>.</p>
-          <details><summary>How it works (1 more)</summary><ul><li>Compared speed and accuracy against brute force, FAISS and Chroma; FAISS's C++ is about 10x faster than my Python version.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">FAISS</span><span class="tag">Chroma</span><span class="tag">matplotlib</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/hnsw-vector-search" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">hnsw-vector-search</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="web" data-tracks="web" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="flow" role="img" aria-label="Google Sign-In then Riverpod then Firestore then Gemini API"><div class="node">Google Sign-In<small>Firebase Auth</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Riverpod<small>derived providers</small></div><span class="arrow" aria-hidden="true"></span><div class="node hi">Firestore<small>users/{uid} rules</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Gemini API<small>JSON-schema insights</small></div></div><p class="cap">Flutter app architecture: one service class per dependency.</p></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="web">Full-stack &amp; mobile</span></div>
-          <h3>Budget Tracker</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Multi-User Mobile Finance App</p>
-          <div class="metric"><b>5</b><span>tabs, every record behind per-user Firestore rules</span></div>
-          <p class="desc">Built a <b>Flutter</b> finance app with <b>Google Sign-In</b> where each user sees only their own data, enforced by <b>Firestore security rules</b>; it also works offline.</p>
-          <details><summary>How it works (5 more)</summary><ul><li>Kept one service per outside system (database, login, AI) so each is easy to swap, and all totals and charts update live through <b>Riverpod</b>.</li><li>Added an AI insights tab using the <b>Gemini API</b> with structured JSON replies; the API key is never committed, and the app still works without it.</li><li>Built five screens (home, transactions, charts, AI insights, budgets) with donut, bar and line charts, light/dark themes and filters.</li><li>Fixed sign-in after the <b>google_sign_in 7.x</b> update changed its API, by reading the package's source code because most guides were out of date.</li><li>Wrote a step-by-step <b>setup guide</b>: Firebase setup, Google login keys, security rules, and keeping the API key out of git.</li></ul></details>
-          <div class="stack"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Riverpod</span><span class="tag">Firebase Auth</span><span class="tag">Cloud Firestore</span><span class="tag">Gemini API</span><span class="tag">fl_chart</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/budget-tracker" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">budget-tracker</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ml" data-tracks="ml" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="flow" role="img" aria-label="Lost item then TF-IDF then Colour + LBP then Cosine rank"><div class="node">Lost item<small>text + photo</small></div><span class="arrow" aria-hidden="true"></span><div class="node">TF-IDF<small>1,000 terms</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Colour + LBP<small>image features</small></div><span class="arrow" aria-hidden="true"></span><div class="node hi">Cosine rank<small>top-k, MRR</small></div></div></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ml">ML &amp; vision</span></div>
-          <h3>Campus Lost and Found</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Classical-ML Item Matcher</p>
-          <div class="metric"><b>0.6 / 0.4</b><span>text and image similarity blend</span></div>
-          <p class="desc">Matched lost items to found items using their descriptions (<b>TF-IDF</b>) and photos (colour and texture features): a simple, explainable approach without deep learning.</p>
-          <details><summary>How it works (3 more)</summary><ul><li>Built a <b>similarity search</b> that ranks the best matches by <b>cosine similarity</b> of text and image features, in a <b>Streamlit</b> app.</li><li>Combined text and image scores (60/40) and measured how well it ranks with <b>top-k accuracy</b> and <b>MRR</b> against known answers.</li><li>Split the code into clear modules (data, features, matching, evaluation) with a <b>Streamlit</b> app to search and review matches.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">OpenCV</span><span class="tag">Streamlit</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/campus-lost-and-found" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">campus-lost-and-found</span>
-          </div>
-        </div>
-      </article>
-      <article class="project wide" data-track="sys" data-tracks="sys" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><figure class="chart" style="margin:0"><figcaption class="chart-title">Matrix multiply throughput<small>GFLOPS, higher is better</small></figcaption><div class="bars"><div class="bar" style="--w:0.60%"><span class="lbl">Naive loop · 1 core</span><span class="track" title="Naive loop · 1 core: 2.3"><span class="fill"></span><span class="val">2.3</span></span></div><div class="bar hi" style="--w:15.83%"><span class="lbl">My NEON kernel · 1 core</span><span class="track" title="My NEON kernel · 1 core: 109.7"><span class="fill"></span><span class="val">109.7</span></span></div><div class="bar" style="--w:78.50%"><span class="lbl">OpenBLAS · its best, 5 threads</span><span class="track" title="OpenBLAS · its best, 5 threads: 544"><span class="fill"></span><span class="val inside">544</span></span></div><div class="bar hi" style="--w:100.00%"><span class="lbl">My kernel + OpenMP · 11 cores</span><span class="track" title="My kernel + OpenMP · 11 cores: 693"><span class="fill"></span><span class="val inside">693</span></span></div></div><p class="chart-note">One core at n = 1000. On 11 threads OpenBLAS drops to 369.1; it peaks at 544 on 5.</p></figure><p class="cap">Numbers from the repo&#x27;s benchmark runs.</p></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="sys">C++ &amp; systems</span></div>
-          <h3>Fast GEMM</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Matrix Multiplication from Scratch</p>
-          <div class="metric"><b>48×</b><span>faster than a naive loop on one core</span></div>
-          <p class="desc">Wrote a fast matrix multiply in <b>C++</b> with <b>ARM NEON</b>, speeding it up from 2.3 to <b>109.7 GFLOPS</b> on one core (<b>48x faster</b>), within 5% of <b>OpenBLAS</b>.</p>
-          <details><summary>How it works (2 more)</summary><ul><li>Used <b>OpenMP</b> to spread the work across 11 cores, reaching <b>693 GFLOPS</b> (OpenBLAS peaked at 544).</li><li>Found and fixed a slowdown at power-of-two matrix sizes caused by cache conflicts. Every version is checked against OpenBLAS for correct results.</li></ul></details>
-          <div class="stack"><span class="tag">C++17</span><span class="tag">ARM NEON intrinsics</span><span class="tag">OpenMP</span><span class="tag">OpenBLAS</span><span class="tag">Make</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/fast-gemm-cpp" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">fast-gemm-cpp</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="sys" data-tracks="sys ml" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="tiles"><div><b>44.5 µs</b><span>median batch-1 latency</span></div><div><b>152K</b><span>images per second on 11 threads</span></div><div><b>0</b><span>mismatches vs PyTorch on 10,000 images</span></div></div></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="sys">C++ &amp; systems</span><span class="badge track" data-track="ml">ML &amp; vision</span></div>
-          <h3>Tiny Inference Engine for a PyTorch CNN</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>44.5 µs</b><span>batch-1 latency</span></div>
-          <p class="desc">Built a <b>C++</b> engine that runs a <b>PyTorch</b>-trained digit-recognition CNN. Its output matches PyTorch on <b>all 10,000 test images</b> (98.66% accuracy).</p>
-          <details><summary>How it works (3 more)</summary><ul><li>Picked the fastest method for each layer (direct or <b>Winograd</b>): <b>44.5 µs</b> per image, 3.4x faster than one method for all, and 152K images/s on 11 threads.</li><li>Made the engine use <b>no new memory</b> after the first run by reusing two buffers and preparing the weights once at load time.</li><li>Trained a CNN in <b>PyTorch</b> on MNIST to <b>98.66%</b> accuracy and exported it, so a separate C++ engine could be checked against it on all 10,000 test images.</li></ul></details>
-          <div class="stack"><span class="tag">C++17</span><span class="tag">PyTorch</span><span class="tag">ARM NEON</span><span class="tag">OpenMP</span><span class="tag">Winograd</span><span class="tag">im2col</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/tiny-inference-engine-cpp" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">tiny-inference-engine-cpp</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="sys" data-tracks="sys" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="tiles"><div><b>1.87×</b><span>Winograd vs im2col, deeper layers</span></div><div><b>1.72×</b><span>from fusing conv + bias + ReLU</span></div><div><b>3</b><span>algorithms checked vs a naive reference</span></div></div></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="sys">C++ &amp; systems</span></div>
-          <h3>Conv2D Kernels</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Direct, im2col + GEMM and Winograd</p>
-          <div class="metric"><b>1.87×</b><span>Winograd over im2col on deeper layers</span></div>
-          <p class="desc">Wrote 3x3 convolution three ways (direct, <b>im2col + GEMM</b>, <b>Winograd</b>) and compared them on five layer sizes: Winograd is up to 1.87x faster on deep layers, direct wins on the first layer.</p>
-          <details><summary>How it works (2 more)</summary><ul><li>Tested merging convolution, bias and <b>ReLU</b> into one step: <b>1.72x</b> faster on large outputs, no gain on deeper layers.</li><li>Used <b>C++ templates</b> so the plain and SIMD versions share one piece of code; every output is checked against a simple reference.</li></ul></details>
-          <div class="stack"><span class="tag">C++17 templates</span><span class="tag">ARM NEON</span><span class="tag">im2col</span><span class="tag">Winograd F(2x2, 3x3)</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/conv2d-kernels-cpp" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">conv2d-kernels-cpp</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="sys" data-tracks="sys ml" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><figure class="chart" style="margin:0"><figcaption class="chart-title">Single-core throughput, n = 2048<small>billions of operations per second</small></figcaption><div class="bars"><div class="bar" style="--w:27.22%"><span class="lbl">FP32 kernel</span><span class="track" title="FP32 kernel: 110.5"><span class="fill"></span><span class="val">110.5</span></span></div><div class="bar hi" style="--w:100.00%"><span class="lbl">INT8 kernel (SDOT)</span><span class="track" title="INT8 kernel (SDOT): 405.9"><span class="fill"></span><span class="val inside">405.9</span></span></div></div><p class="chart-note">Weights shrank from 808 KB to 203 KB at 98.73% accuracy.</p></figure></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="sys">C++ &amp; systems</span><span class="badge track" data-track="ml">ML &amp; vision</span></div>
-          <h3>INT8 Quantised Kernels and Post-Training Quantisation</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>3.7×</b><span>INT8 SDOT over the FP32 kernel</span></div>
-          <p class="desc">Wrote an <b>8-bit integer</b> matrix multiply on ARM's <b>SDOT</b> instruction: <b>405.9 GOPS</b> on one core (3.7x the float version) and <b>2.14 TOPS</b> on 11 threads.</p>
-          <details><summary>How it works (2 more)</summary><ul><li><b>Quantised</b> the MNIST CNN to 8-bit after training: accuracy stayed at <b>98.73%</b>, 99.9% of predictions matched the original, and the model shrank from <b>808 KB to 203 KB</b>.</li><li>Showed that 8-bit is not always faster: without SDOT the kernel was <b>2.8x slower</b> than float, and the small network got only 1.2x faster overall.</li></ul></details>
-          <div class="stack"><span class="tag">C++17</span><span class="tag">ARM NEON SDOT</span><span class="tag">OpenMP</span><span class="tag">PyTorch</span><span class="tag">INT8 quantisation</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/int8-quantized-kernels-cpp" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">int8-quantized-kernels-cpp</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="sys" data-tracks="sys ml" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><figure class="chart" style="margin:0"><figcaption class="chart-title">Attention at L = 1024, one thread<small>milliseconds, lower is better</small></figcaption><div class="bars"><div class="bar" style="--w:100.00%"><span class="lbl">Naive loops</span><span class="track" title="Naive loops: 507 ms"><span class="fill"></span><span class="val inside">507 ms</span></span></div><div class="bar hi" style="--w:4.22%"><span class="lbl">GEMM + NEON kernels</span><span class="track" title="GEMM + NEON kernels: 21.4 ms"><span class="fill"></span><span class="val">21.4 ms</span></span></div></div></figure></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="sys">C++ &amp; systems</span><span class="badge track" data-track="ml">ML &amp; vision</span></div>
-          <h3>Transformer Kernels</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Softmax, LayerNorm and Attention</p>
-          <div class="metric"><b>24×</b><span>faster attention than naive loops</span></div>
-          <p class="desc">Wrote fast <b>NEON</b> versions of softmax, LayerNorm and <b>multi-head attention</b>: softmax runs <b>3.3-3.5x</b> and LayerNorm <b>3.9-8.3x</b> faster than the plain versions.</p>
-          <details><summary>How it works (2 more)</summary><ul><li>Attention at length 1024 runs in <b>21.4 ms</b> vs 507 ms for simple loops; working in tiles cuts memory at length 4096 from <b>64 MB to 4 MB</b> with no slowdown.</li><li>Tested numerical stability: the textbook softmax gives NaN on large inputs, while my two-pass LayerNorm stays within 5.1e-4 of float64.</li></ul></details>
-          <div class="stack"><span class="tag">C++17</span><span class="tag">ARM NEON</span><span class="tag">OpenMP</span><span class="tag">multi-head attention</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/transformer-kernels-cpp" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">transformer-kernels-cpp</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ml" data-tracks="ml" data-reveal style="--i:1">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="flow" role="img" aria-label="Traffic video then YOLOv4 then Count then Signal"><div class="node">Traffic video<small>recorded file</small></div><span class="arrow" aria-hidden="true"></span><div class="node">YOLOv4<small>OpenCV DNN, COCO</small></div><span class="arrow" aria-hidden="true"></span><div class="node hi">Count<small>cars, buses, trucks, bikes</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Signal<small>green above 10 vehicles</small></div></div></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ml">ML &amp; vision</span></div>
-          <h3>Smart Traffic Control</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem">Vehicle Counting with YOLOv4</p>
-          <div class="metric"><b>4</b><span>vehicle classes counted in every frame</span></div>
-          <p class="desc">Built a <b>YOLOv4</b> + <b>OpenCV</b> app that counts cars, buses, trucks and bikes in traffic videos and turns the signal green when there are more than 10 vehicles.</p>
-          <details><summary>How it works (1 more)</summary><ul><li>Kept only confident detections (above 0.7) and removed duplicate boxes, so each vehicle is counted once per frame.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">YOLOv4</span><span class="tag">NumPy</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/trafficsystems" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">trafficsystems</span>
-          </div>
-        </div>
-      </article>
-      <article class="project" data-track="ml" data-tracks="ml" data-reveal style="--i:0">
-        <span class="spot" aria-hidden="true"></span>
-        <div class="visual"><div class="flow" role="img" aria-label="2–3 photos then MASt3R then Global align then Point cloud"><div class="node">2–3 photos<small>unposed</small></div><span class="arrow" aria-hidden="true"></span><div class="node">MASt3R<small>all image pairs</small></div><span class="arrow" aria-hidden="true"></span><div class="node">Global align<small>DUSt3R</small></div><span class="arrow" aria-hidden="true"></span><div class="node hi">Point cloud<small>.ply + PDF report</small></div></div></div>
-        <div class="body">
-          <div class="meta"><span class="badge track" data-track="ml">ML &amp; vision</span></div>
-          <h3>3D Scene Reconstruction from Unposed Photos</h3>
-          <p class="sub" style="color:var(--muted);margin-top:-8px;font-size:.92rem"></p>
-          <div class="metric"><b>2–3</b><span>unposed photos to a 3D point cloud</span></div>
-          <p class="desc">Built a pipeline on the <b>MASt3R</b> model that turns 2-3 ordinary photos into a coloured <b>3D point cloud</b>.</p>
-          <details><summary>How it works (1 more)</summary><ul><li>It lines up the photos, removes noise, works out where each camera was, and writes a PDF report for each scene automatically.</li></ul></details>
-          <div class="stack"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">MASt3R / DUSt3R (ViT-Large)</span><span class="tag">Google Colab</span></div>
-          <div class="foot">
-            <a class="gh" href="https://github.com/SritarunLakkaraju/mast3r-reconstruction" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View code</a>
-            <span class="repo">mast3r-reconstruction</span>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="hackathons" aria-labelledby="hack-title">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">07</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">07</span> / 09</span><span class="status"><i></i>Hackathons</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">Hackathons</span>
-      <h2 id="hack-title" class="split"><span class="w"><span style="--wi:0">Built</span></span> <span class="w"><span style="--wi:1">under</span></span> <span class="w"><span style="--wi:2">a</span></span> <span class="w"><span style="--wi:3">deadline</span></span></h2>
-    </div>
-    <div class="hacks"><div class="hack" data-track="ai" data-reveal style="--i:0"><div class="big">HackWithHyderabad 3.0</div><p>Built DealMind, a memory-backed sales agent, end to end during the hackathon.</p><div class="made">built → DealMind</div></div><div class="hack" data-track="web" data-reveal style="--i:1"><div class="big">Razorpay Buildathon</div><p>Built LedgerLock for Track 04 (AI Finance Controller): payment reconciliation with 0 false matches.</p><div class="made">built → LedgerLock</div></div></div>
-  </div>
-</section>
-
-<section class="block" id="journey" aria-labelledby="journey-title">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">08</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">08</span> / 09</span><span class="status"><i></i>Journey</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">Journey</span>
-      <h2 id="journey-title" class="split"><span class="w"><span style="--wi:0">Education</span></span> <span class="w"><span style="--wi:1">&amp;</span></span> <span class="w"><span style="--wi:2">certificates</span></span></h2>
-    </div>
-    <div class="journey">
-      <div>
-        <h3 class="col">Education</h3>
-        <div class="timeline"><span class="line-fill" aria-hidden="true"></span><div class="tl" data-reveal data-track="ai"><time>2025 – 2027 (Expected)</time><h4>Mahindra University, Hyderabad</h4><p>Master of Technology in Artificial Intelligence and Data Science</p></div><div class="tl" data-reveal data-track="web"><time>2024 – 2025</time><h4>Daksh Gurukul, IIT Guwahati</h4><p>Micro-credit Program in Computer Science and Engineering</p></div><div class="tl" data-reveal data-track="sys"><time>2019 – 2023</time><h4>MVSR Engineering College (Osmania University), Hyderabad</h4><p>Bachelor of Technology in Computer Science and Engineering</p></div>
-          <div class="tl" data-reveal data-track="ml"><time>Coursework</time><h4>Core subjects</h4><div class="coursework"><div><b>Computer Science:</b> Introduction to C/C++, Object Oriented Programming in C++, Data Structures and Algorithms, Operating Systems, Database Management Systems</div><div><b>Mathematics:</b> Numerical Methods</div></div></div>
-        </div>
-      </div>
-      <div>
-        <h3 class="col">Certificates</h3>
-        <div class="timeline"><span class="line-fill" aria-hidden="true"></span><div class="tl" data-reveal data-track="ai"><time>Nov 2026</time><h4>Claude Code in Action</h4><p>Anthropic, via Coursera. Agentic workflows, tool calling, context management and AI-assisted code review. <a href="https://www.coursera.org/account/accomplishments/verify/V98HZKUGWJST" target="_blank" rel="noopener">Verify certificate ↗</a></p></div><div class="tl" data-reveal data-track="ml"><time>Certificate</time><h4>The Complete Python Bootcamp: Zero to Hero in Python</h4><p>Udemy</p></div><div class="tl" data-reveal data-track="ml"><time>Certificate</time><h4>RDBMS PostgreSQL Training</h4><p>Spoken Tutorial Project, IIT Bombay</p></div><div class="tl" data-reveal data-track="ml"><time>Certificate</time><h4>Database Programming with SQL</h4><p>Oracle Academy</p></div><div class="tl" data-reveal data-track="ml"><time>Certificate</time><h4>Arduino Training</h4><p>Spoken Tutorial Project, IIT Bombay</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="resumes" aria-labelledby="resumes-title">
-  <div class="container">
-    <span class="ghost" aria-hidden="true" data-parallax="-0.12">09</span>
-    <div class="chapter-top caps" aria-hidden="true"><span><span class="idx">09</span> / 09</span><span class="status"><i></i>Resumes</span></div>
-    <div class="section-head" data-reveal>
-      <span class="kicker">Resumes</span>
-      <h2 id="resumes-title" class="split"><span class="w"><span style="--wi:0">18</span></span> <span class="w"><span style="--wi:1">resumes,</span></span> <span class="w"><span style="--wi:2">one</span></span> <span class="w"><span style="--wi:3">per</span></span> <span class="w"><span style="--wi:4">role</span></span></h2>
-      <p>Each one leads with the projects that role cares about. Pick the closest match.</p>
-    </div>
-    <div class="resume-groups"><div class="rgroup" data-track="ai" data-reveal style="--i:0"><h3>AI &amp; data</h3><p>Agents, RAG, models and evaluation.</p><ul><li><a href="resumes/Sritarun_Lakkaraju_GenAI_LLM_Engineer_Resume.pdf" target="_blank" rel="noopener">Generative AI / LLM Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener">Forward Deployed Engineer | AI Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Machine_Learning_Engineer_Resume.pdf" target="_blank" rel="noopener">Machine Learning Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Data_Scientist_Resume.pdf" target="_blank" rel="noopener">Data Scientist <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Data_Engineer_Resume.pdf" target="_blank" rel="noopener">Data Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Data Analyst <small>PDF</small></a></li></ul></div><div class="rgroup" data-track="web" data-reveal style="--i:1"><h3>Software &amp; full-stack</h3><p>Products, APIs, apps, testing and support.</p><ul><li><a href="resumes/Sritarun_Lakkaraju_Software_Engineer_Resume.pdf" target="_blank" rel="noopener">Software Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Full_Stack_Developer_Resume.pdf" target="_blank" rel="noopener">Full Stack Developer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Backend_Engineer_Resume.pdf" target="_blank" rel="noopener">Backend Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Python_Developer_Resume.pdf" target="_blank" rel="noopener">Python Developer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Mobile_App_Developer_Resume.pdf" target="_blank" rel="noopener">Mobile App Developer (Flutter) <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Frontend_Developer_Resume.pdf" target="_blank" rel="noopener">Frontend Developer (React) <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_QA_SDET_Resume.pdf" target="_blank" rel="noopener">QA / SDET (Software Test Engineer) <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Support_Engineer_Resume.pdf" target="_blank" rel="noopener">Technical Support / Application Support Engineer <small>PDF</small></a></li></ul></div><div class="rgroup" data-track="sys" data-reveal style="--i:2"><h3>Systems &amp; vision</h3><p>Kernels, inference and computer vision.</p><ul><li><a href="resumes/Sritarun_Lakkaraju_CPP_Software_Engineer_Resume.pdf" target="_blank" rel="noopener">C++ Software Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_ML_Systems_Performance_Engineer_Resume.pdf" target="_blank" rel="noopener">ML Systems / HPC Performance Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Edge_AI_Embedded_Engineer_Resume.pdf" target="_blank" rel="noopener">Edge AI / Embedded Software Engineer <small>PDF</small></a></li><li><a href="resumes/Sritarun_Lakkaraju_Computer_Vision_Engineer_Resume.pdf" target="_blank" rel="noopener">Computer Vision Engineer <small>PDF</small></a></li></ul></div></div>
-  </div>
-</section>
-
+<section class="band sky" id="resumes" aria-labelledby="res-t"><svg class="edge" viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121 Q50 60 100 121Z"/></svg><div class="wrap">
+  <h2 id="res-t">What are you hiring for?</h2>
+  <p class="lead" style="margin-top:18px">Pick the role. You’ll get a one-page resume that leads with the matching projects.</p>
+  <div class="picker"><div class="roles"><div><h3>Software &amp; full-stack</h3><ul><li><a href="resumes/Sritarun_Lakkaraju_Software_Engineer_Resume.pdf" target="_blank" rel="noopener">Software Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Full_Stack_Developer_Resume.pdf" target="_blank" rel="noopener">Full Stack Developer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Backend_Engineer_Resume.pdf" target="_blank" rel="noopener">Backend Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Python_Developer_Resume.pdf" target="_blank" rel="noopener">Python Developer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Mobile_App_Developer_Resume.pdf" target="_blank" rel="noopener">Mobile App Developer (Flutter)</a></li><li><a href="resumes/Sritarun_Lakkaraju_Frontend_Developer_Resume.pdf" target="_blank" rel="noopener">Frontend Developer (React)</a></li><li><a href="resumes/Sritarun_Lakkaraju_QA_SDET_Resume.pdf" target="_blank" rel="noopener">QA / SDET (Software Test Engineer)</a></li><li><a href="resumes/Sritarun_Lakkaraju_Support_Engineer_Resume.pdf" target="_blank" rel="noopener">Technical Support / Application Support Engineer</a></li></ul></div><div><h3>AI &amp; data</h3><ul><li><a href="resumes/Sritarun_Lakkaraju_GenAI_LLM_Engineer_Resume.pdf" target="_blank" rel="noopener">Generative AI / LLM Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Forward_Deployed_Engineer_Resume.pdf" target="_blank" rel="noopener">Forward Deployed Engineer | AI Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Machine_Learning_Engineer_Resume.pdf" target="_blank" rel="noopener">Machine Learning Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Data_Scientist_Resume.pdf" target="_blank" rel="noopener">Data Scientist</a></li><li><a href="resumes/Sritarun_Lakkaraju_Data_Engineer_Resume.pdf" target="_blank" rel="noopener">Data Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Data Analyst</a></li></ul></div><div><h3>Systems &amp; vision</h3><ul><li><a href="resumes/Sritarun_Lakkaraju_CPP_Software_Engineer_Resume.pdf" target="_blank" rel="noopener">C++ Software Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_ML_Systems_Performance_Engineer_Resume.pdf" target="_blank" rel="noopener">ML Systems / HPC Performance Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Edge_AI_Embedded_Engineer_Resume.pdf" target="_blank" rel="noopener">Edge AI / Embedded Software Engineer</a></li><li><a href="resumes/Sritarun_Lakkaraju_Computer_Vision_Engineer_Resume.pdf" target="_blank" rel="noopener">Computer Vision Engineer</a></li></ul></div></div>
+    <aside class="sheet" aria-live="polite"><h3></h3><p class="sum"></p><h4>Leads with</h4><ul></ul><a class="btn" href="#" target="_blank" rel="noopener"><span></span></a></aside></div>
+</div></section>
 </main>
 
-<footer class="contact" id="contact">
-  <div class="glow" aria-hidden="true" data-parallax="-0.1"></div>
-  <div class="container">
-    <span class="kicker">Contact</span>
-    <h2 style="margin-top:22px"><a href="mailto:lakkarajusri17@gmail.com"><span class="outline">Let’s build</span><br>something.</a></h2>
-    <p class="lede">I’m looking for AI, full-stack and systems roles. The fastest way to reach me is email.</p>
-    <div class="row">
-      <a class="btn primary" href="mailto:lakkarajusri17@gmail.com">lakkarajusri17@gmail.com <span class="arr">→</span></a>
-      <a class="btn" href="https://github.com/SritarunLakkaraju" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/sritarun-lakkaraju" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-    <div class="footer">
-      <span>© 2026 Sritarun Lakkaraju</span>
-      <span>Screens and figures come from local runs; results marked “synthetic” use seeded synthetic data.</span>
-    </div>
-  </div>
+<footer class="band deep contact" id="contact"><svg class="edge" viewBox="0 0 100 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 121 Q50 60 100 121Z"/></svg>
+  <div class="pool" aria-hidden="true"><canvas id="ink2"></canvas></div>
+  <div class="wrap"><h2>Have a role in mind? Write to me.</h2>
+    <p class="lead">I’m looking for software, AI and systems roles.</p>
+    <a class="mail" href="mailto:lakkarajusri17@gmail.com">lakkarajusri17@gmail.com</a>
+    <div class="links"><button class="pill copy" type="button" data-v="lakkarajusri17@gmail.com" hidden>Copy address</button>
+      <a class="text" href="https://www.linkedin.com/in/sritarun-lakkaraju" target="_blank" rel="noopener">LinkedIn</a><a class="text" href="https://github.com/SritarunLakkaraju" target="_blank" rel="noopener">GitHub</a></div></div>
+  <div class="wrap fine"><span>Sritarun Lakkaraju, Hyderabad, 2026</span><a href="#top">Back to top</a></div>
 </footer>
 
-<a class="to-top" href="#top" aria-label="Back to top">↑</a>
-<dialog class="lightbox" aria-label="Screenshot"><button class="close" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
-<script src="vendor/lenis.min.js" defer></script>
-<script src="main.js" defer></script>
-<script type="module" src="hero3d.js"></script>
-<script type="module" src="extras.js"></script>
+<div class="peek" aria-hidden="true"><img alt=""></div>
+<dialog aria-label="Screenshot"><button type="button" autofocus>Close</button><img alt=""></dialog>
+<script type="application/json" id="roles">[{"label": "Software Engineer", "summary": "M.Tech (AI and Data Science, 2027) who builds well-tested backends in Python and FastAPI and fast systems code in C++: a payment reconciler with 0 false matches across 300 orders, and a matrix multiply within 5% of OpenBLAS.", "projects": ["LedgerLock", "Fast GEMM", "DealMind", "Budget Tracker"]}, {"label": "Full Stack Developer", "summary": "M.Tech (AI and Data Science) student graduating in 2027 who builds complete products with React, Flutter, FastAPI, Firebase and SQL. Built DealMind (an AI sales assistant with a React front end and FastAPI back end), LedgerLock (a payment reconciler with a REST API and React UI) and a multi-user Flutter budget app. Looking for a full-stack developer role.", "projects": ["DealMind", "LedgerLock", "Budget Tracker"]}, {"label": "Backend Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027 who builds reliable backends with Python, FastAPI, Pydantic, SQL and pytest. Built LedgerLock (payment matching with 51 tests and 0 wrong matches), DealMind (a multi-agent FastAPI service with retry queues) and a Firebase-backed budget app. Looking for a backend engineering role.", "projects": ["LedgerLock", "DealMind", "Budget Tracker", "Fast GEMM"]}, {"label": "Python Developer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in Python, FastAPI, Pydantic, pytest and SQL. Built LedgerLock (payment matching with 51 tests), DealMind (a multi-agent AI service), a Streamlit lost-and-found matcher and a YOLO traffic counter with OpenCV. Looking for a Python developer role.", "projects": ["LedgerLock", "DealMind", "Campus Lost and Found", "Smart Traffic Control"]}, {"label": "Mobile App Developer (Flutter)", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in Flutter, Dart, Riverpod and Firebase. Built a multi-user budget app with Google Sign-In, per-user security rules, offline support and Gemini AI insights, plus FastAPI back ends for DealMind and LedgerLock. Looking for a mobile developer role.", "projects": ["Budget Tracker", "DealMind", "LedgerLock"]}, {"label": "Frontend Developer (React)", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in React, Vite, Tailwind CSS, JavaScript and Flutter. Built React front ends for DealMind (live updates over SSE) and LedgerLock (plain-English payment explanations), and a five-screen Flutter budget app with charts and light/dark themes. Looking for a frontend developer role.", "projects": ["DealMind", "LedgerLock", "Budget Tracker"]}, {"label": "QA / SDET (Software Test Engineer)", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in pytest, Python, regression testing and test data generation. Wrote 51 tests and a golden regression run for LedgerLock, evaluation sets that check every change to a RAG assistant and a support bot, and checked a C++ engine against PyTorch on 10,000 images. Looking for a QA, SDET or test automation role.", "projects": ["LedgerLock", "Agentic RAG Assistant on Google ADK", "Customer Support Agent for a Small Business", "Tiny Inference Engine for a PyTorch CNN"]}, {"label": "Technical Support / Application Support Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027 who enjoys finding out why something broke, skilled in Python, SQL, REST APIs, Linux and Firebase. Fixed a broken Google Sign-In by reading the package source, wrote a step-by-step setup guide, built clear error messages into DealMind and LedgerLock, and tracked down a C++ slowdown. Looking for a technical or application support role.", "projects": ["LedgerLock", "DealMind", "Budget Tracker", "Fast GEMM"]}, {"label": "Generative AI / LLM Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in Google ADK, CrewAI, RAG, Gemini and Python. Built an agentic RAG assistant (98.3% correct answers on 362 test questions), a CrewAI report writer that checks every number, an LLM-explained payment reconciler and Gemini insights in a Flutter app. Looking for a GenAI / LLM engineering role.", "projects": ["Agentic RAG Assistant on Google ADK", "CrewAI Weekly Business Report on a SQL Warehouse", "LedgerLock", "Budget Tracker"]}, {"label": "Forward Deployed Engineer | AI Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027 with strong Python and Data Structures and Algorithms. Built AI agents on Google ADK, LangGraph and CrewAI: a RAG assistant with 98.3% correct answers, a report writer that checks every number, a sales agent with human approval, and an invoice pipeline that caught 12/12 planted errors. Looking for a forward deployed or AI engineering role.", "projects": ["Agentic RAG Assistant on Google ADK", "CrewAI Weekly Business Report on a SQL Warehouse", "DealMind v2", "Event-driven Invoice Intelligence Pipeline"]}, {"label": "Machine Learning Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in PyTorch, OpenCV, YOLO and C++. Built a C++ engine that matches a PyTorch CNN on all 10,000 test images and quantised it to INT8 (98.73% accuracy, 4x smaller), plus YOLOv4 vehicle counting and 3D reconstruction from photos. Looking for an ML engineering role.", "projects": ["Tiny Inference Engine for a PyTorch CNN", "INT8 Quantised Kernels and Post-Training Quantisation", "Smart Traffic Control", "3D Scene Reconstruction from Unposed Photos"]}, {"label": "Data Scientist", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in Python, SQL, pandas, scikit-learn and PyTorch, with a focus on honest evaluation. Measured a payment matcher with precision, recall and F1 (0 wrong matches), ranked lost-and-found items with TF-IDF and MRR, and trained a 98.66% CNN, then quantised it to INT8. Looking for a data scientist role.", "projects": ["LedgerLock", "Campus Lost and Found", "Tiny Inference Engine for a PyTorch CNN", "INT8 Quantised Kernels and Post-Training Quantisation"]}, {"label": "Data Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in Python, SQL, Pydantic, DuckDB and PostgreSQL. Built an event-driven invoice pipeline (12/12 planted errors caught, no duplicates), safe text-to-SQL reports over a warehouse, and a repeatable test-data generator for payment matching. Looking for a data engineering role.", "projects": ["Event-driven Invoice Intelligence Pipeline", "CrewAI Weekly Business Report on a SQL Warehouse", "LedgerLock", "DealMind"]}, {"label": "Data Analyst", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in SQL, Python, pandas and matplotlib. Built a weekly business report with charts where all 43 numbers are checked against the queries, measured payment matching with precision, recall and F1, and built spending charts in a Flutter budget app. Looking for a data analyst role.", "projects": ["CrewAI Weekly Business Report on a SQL Warehouse", "LedgerLock", "Campus Lost and Found", "Budget Tracker"]}, {"label": "C++ Software Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in C++17, ARM NEON, OpenMP and templates. Built a series of C++ projects: a matrix multiply within 5% of OpenBLAS (693 GFLOPS on 11 cores), three convolution methods, transformer kernels, and an inference engine that matches PyTorch on all 10,000 test images. Looking for a C++ developer role.", "projects": ["Fast GEMM", "Tiny Inference Engine for a PyTorch CNN", "Conv2D Kernels", "Transformer Kernels"]}, {"label": "ML Systems / HPC Performance Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in C++, ARM NEON, OpenMP and PyTorch. Wrote and tuned GEMM (693 GFLOPS), INT8 (2.14 TOPS), attention and CNN inference kernels, each checked against OpenBLAS or PyTorch. Looking for ML systems, inference or performance engineering roles.", "projects": ["Fast GEMM", "INT8 Quantised Kernels and Post-Training Quantisation", "Transformer Kernels", "Tiny Inference Engine for a PyTorch CNN"]}, {"label": "Edge AI / Embedded Software Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in C/C++, ARM NEON, INT8 quantisation and OpenMP. Quantised a CNN to 8-bit (808 KB to 203 KB at 98.73% accuracy), built a C++ inference engine that runs in 44.5 µs per image with no new memory after start-up, and wrote fast matrix and convolution kernels. Looking for edge AI or embedded software roles.", "projects": ["INT8 Quantised Kernels and Post-Training Quantisation", "Tiny Inference Engine for a PyTorch CNN", "Conv2D Kernels", "Fast GEMM"]}, {"label": "Computer Vision Engineer", "summary": "M.Tech (AI and Data Science) student graduating in 2027, skilled in OpenCV, YOLO, PyTorch and C++. Built YOLOv4 vehicle counting for traffic signals, 3D point clouds from 2-3 photos with MASt3R, a lost-and-found image matcher, and fast convolution kernels in C++. Looking for a computer vision role.", "projects": ["Smart Traffic Control", "3D Scene Reconstruction from Unposed Photos", "Campus Lost and Found", "Tiny Inference Engine for a PyTorch CNN"]}]</script>
+<script src="vendor/lenis.min.js"></script>
+<script src="fluid.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
