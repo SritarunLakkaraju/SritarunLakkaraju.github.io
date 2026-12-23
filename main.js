@@ -2,156 +2,137 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const root = document.documentElement, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, t) => a + (b - a) * t;
-  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, out = t => 1 - Math.pow(1 - t, 3);
   const jobs = [];                                   // everything that moves shares one rAF loop
   const seen = (el, fn, opt) => new IntersectionObserver(es => es.forEach(e => fn(e.isIntersecting, e)), opt).observe(el);
 
-  /* ---------- smooth scroll ---------- */
-  let lenis = null, vel = 0;
-  if (!still && window.Lenis) {
-    lenis = new Lenis({ lerp: .11, anchors: false });
-    lenis.on('scroll', e => { vel = e.velocity; });
-  }
+  const touch = !matchMedia('(hover:hover) and (pointer:fine)').matches, small = innerWidth <= 860;
+
+  /* ---------- in-page links ---------- */
+  const go = y => scrollTo({ top: y, behavior: still ? 'auto' : 'smooth' });
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href^="#"]'); if (!a) return;
     const t = a.getAttribute('href') === '#top' ? document.body : $(a.getAttribute('href')); if (!t) return;
     e.preventDefault();
-    const y = t === document.body ? 0 : t.getBoundingClientRect().top + scrollY - (t.matches('.band') ? 0 : 90);
-    lenis ? lenis.scrollTo(y, { duration: 1.3 }) : scrollTo(0, y);
+    go(t === document.body ? 0 : t.getBoundingClientRect().top + scrollY - (t.matches('.band') ? 0 : 90));
     if (t !== document.body) { t.tabIndex = -1; t.focus({ preventScroll: true }); }
     history.replaceState(null, '', a.getAttribute('href'));
   });
 
+  /* ---------- positions: measured when the page changes size, never while scrolling ---------- */
+  const spots = []; let vh = innerHeight, sy = scrollY, vel = 0, moved = 0;
+  const measure = () => { vh = innerHeight; for (const s of spots) { const r = s.el.getBoundingClientRect(); s.top = r.top + scrollY; s.h = r.height; } };
+  const spot = el => { const s = { el, top: 0, h: 0 }; spots.push(s); return s; };
+
   /* ---------- ink ---------- */
   const COBALT = [2.3, 1.55, .09], CORAL = [.0, 1.15, 1.3], SKY = [.75, .28, .0];
-  const WHITE = [.55, .5, .2], ROSE = [1.5, .35, .2], LIGHT = [.25, .7, .35];
+  const WHITE = [.55, .5, .2], ROSE = [1.5, .35, .2], LIGHT = [.25, .7, .35], NONE = [0, 0, 0, 0, [0, 0, 0], 1];
   const add = (c, k) => c.map(v => v * k);
   const inks = [];
-  function ink(sel, opt, tint, ahead = '80px') {
+  function ink(sel, opt, tint, ahead) {
     const c = $(sel); if (!c || still) return;
     try {
-      const f = new Fluid(c, opt); c.classList.add('live'); inks.push(f); f.tint = tint;
+      const f = new Fluid(c, opt); inks.push(f); f.tint = tint;
       seen(c, v => { f.on = v; }, { rootMargin: ahead });
       new ResizeObserver(() => f.size()).observe(c);
-      jobs.push((t, ms) => f.frame(ms));
+      jobs.push((t, ms) => { if (!touch || t - moved > 140) f.frame(ms); });   // on phones the ink waits while a finger scrolls
     } catch (e) { /* the CSS gradient underneath stays */ }
   }
   ink('#ink', {
-    paper: [1, 1, 1], fade: .9962, warm: 150,
-    emit(f, t, dt) {
-      const wide = f.asp > 1, k = dt * 60, a = Math.sin(t * .37), b = Math.cos(t * .29);
-      const cx = wide ? .76 : .55, cy = wide ? .5 : .72;
-      f.splat(cx + a * .1, cy + .3 + b * .05, -.05 * b * k, -.085 * k, add(COBALT, .062 * k), .006);
-      f.splat(cx + .05 + .12 * b, cy - .26 + a * .08, .07 * a * k, .06 * k, add(CORAL, .07 * k), .0045);
-      f.splat(cx - .1 + .06 * Math.sin(t * .6), cy + .02, .05 * Math.cos(t * .8) * k, .05 * a * k, add(SKY, .036 * k), .008);
+    paper: [1, 1, 1], mode: small ? 2 : 1, fade: .99, warm: 2.5, lite: small || touch,
+    emit(t, k) {
+      const a = Math.sin(t * .37), b = Math.cos(t * .29), cx = small ? .55 : .76, r = small ? 1.7 : 1;
+      return [
+        [cx + a * .1, .8 + b * .05, -.05 * b * k, -.085 * k, add(COBALT, .062 * k), .006 * r],
+        [cx + .05 + .12 * b, .24 + a * .08, .07 * a * k, .06 * k, add(CORAL, .07 * k), .0045 * r],
+        [cx - .1 + .06 * Math.sin(t * .6), .52, .05 * Math.cos(t * .8) * k, .05 * a * k, add(SKY, .036 * k), .008 * r]];
     }
-  }, n => add(n % 3 ? COBALT : CORAL, .11));
-  // built up front so scrolling never waits for it; it starts pouring just before it is seen
-  ink('#ink2', {
-    paper: [.102, .204, .91], dark: true, fade: .994, warm: 0,
-    emit(f, t, dt) {
-      const k = dt * 60, a = Math.sin(t * .4), b = Math.cos(t * .33);
-      f.splat(.8 + a * .1, .85, -.05 * b * k, -.07 * k, add(ROSE, .05 * k), .006);
-      f.splat(.92, .3 + b * .15, -.06 * k, .04 * a * k, add(WHITE, .04 * k), .006);
+  }, n => add(n % 3 ? COBALT : CORAL, .11), '0px');
+  // phones keep the plain blue footer; elsewhere the second pool is prepared once the page is idle
+  if (!small && !touch) addEventListener('load', () => setTimeout(() => ink('#ink2', {
+    paper: [.102, .204, .91], mode: 0, fade: .985, warm: 0,
+    emit(t, k) {
+      const a = Math.sin(t * .4), b = Math.cos(t * .33);
+      return [[.8 + a * .1, .85, -.05 * b * k, -.07 * k, add(ROSE, .05 * k), .006],
+        [.92, .3 + b * .15, -.06 * k, .04 * a * k, add(WHITE, .04 * k), .006], NONE];
     }
-  }, () => add(LIGHT, .09), '700px');
-  let lx = null, ly = null, n = 0;
-  addEventListener('pointermove', e => {
-    if (lx !== null) for (const f of inks) if (f.on && !f.dead) {
-      const d = Math.hypot(e.clientX - lx, e.clientY - ly);
-      if (d > 1) f.pointer(e.clientX, e.clientY, e.clientX - lx, e.clientY - ly, f.tint(++n >> 5));
-    }
-    lx = e.clientX; ly = e.clientY;
-  }, { passive: true });
-
-  /* ---------- the name: letters widen near the pointer ---------- */
-  const letters = $$('.name i').map(el => ({ el, w: 78, x: 0, y: 0, last: 0 }));
-  if (!still && letters.length) {
-    let on = true, t0 = performance.now();
-    seen($('.name'), v => { on = v; });
-    const place = () => letters.forEach(l => { const r = l.el.getBoundingClientRect(); l.x = r.left + r.width / 2; l.y = r.top + r.height / 2 + scrollY; });
-    place(); addEventListener('resize', place);
-    if (document.fonts) document.fonts.ready.then(place);
-    jobs.push(t => {
-      if (!on) return;
-      const R = innerWidth * .17, y = ly === null ? -1e4 : ly + scrollY;
-      letters.forEach((l, i) => {
-        const near = lx === null ? 0 : Math.exp(-(((lx - l.x) ** 2 + (y - l.y) ** 2) / (R * R)));
-        const intro = clamp((t - t0 - i * 28) / 200);
-        l.w += (mix(78, mix(103, 125, near), intro) - l.w) * .085;
-        if (Math.abs(l.w - l.last) > .15) { l.last = l.w; l.el.style.fontVariationSettings = `"wdth" ${l.w.toFixed(1)}`; }
-      });
+  }, () => add(LIGHT, .09), '300px'), 1200));
+  let lx = null, ly = null, px = null, py = null, n = 0;
+  if (!touch) {
+    addEventListener('pointermove', e => { lx = e.clientX; ly = e.clientY; }, { passive: true });
+    jobs.push(() => {                                 // one stir per frame, however many events the mouse sends
+      if (lx === px && ly === py) return;
+      if (px !== null) for (const f of inks) if (f.on && !f.dead) f.pointer(lx, ly, lx - px, ly - py, f.tint(++n >> 5));
+      px = lx; py = ly;
     });
   }
 
-  /* ---------- project names widen as they arrive; bands have a liquid top edge ---------- */
-  const names = $$('.swell').map(el => ({ el, last: 0 }));
-  const edges = $$('.edge path').map(el => ({ el, band: el.closest('.band'), last: -1 }));
+  /* ---------- project names stretch open once; bands have a liquid top edge ---------- */
+  if (!still) $$('.swell').forEach(el => seen(el.parentNode, v => { if (v) el.classList.add('in'); }, { rootMargin: '0px 0px -12% 0px' }));
+  const edges = $$('.edge').map(el => ({ el, at: spot(el.closest('.band')), last: -1 }));
   let bulge = 0, bv = 0;
   if (!still) jobs.push(() => {
     bv += (Math.min(Math.abs(vel) * 2.2, 70) - bulge) * .09; bv *= .74; bulge += bv; vel *= .94;   // spring
-    const H = innerHeight;
-    const a = names.map(o => o.el.getBoundingClientRect().top), b = edges.map(o => o.band.getBoundingClientRect().top);
-    names.forEach((o, i) => {
-      if (a[i] < -300 || a[i] > H + 200) return;
-      const w = mix(75, 118, out(clamp((H - a[i]) / (H * .62))));
-      if (Math.abs(w - o.last) > .15) { o.last = w; o.el.style.fontVariationSettings = `"wdth" ${w.toFixed(1)}`; }
-    });
-    edges.forEach((o, i) => {
-      if (b[i] < -20 || b[i] > H + 160) return;
-      const h = clamp(mix(8, 74, clamp(b[i] / H)) + bulge, 0, 118);
-      if (Math.abs(h - o.last) > .3) { o.last = h; o.el.setAttribute('d', `M0 121 Q50 ${(121 - h * 2).toFixed(1)} 100 121Z`); }
-    });
+    for (const o of edges) {
+      const y = o.at.top - sy; if (y < -20 || y > vh + 160) continue;
+      const h = clamp((mix(8, 74, clamp(y / vh)) + bulge) / 118);
+      if (Math.abs(h - o.last) > .002) { o.last = h; o.el.style.transform = `scaleY(${h.toFixed(3)})`; }
+    }
   });
 
-  /* ---------- LedgerLock: 300 orders, three records each ---------- */
-  const lc = $('#ledger-canvas');
-  if (lc) {
-    const g = lc.getContext('2d'), N = 300, FLAG = 12, sec = $('.pin-wrap');
+  /* ---------- LedgerLock: 300 orders, three records each. The GPU moves all 900 dots in one draw call ---------- */
+  const lc = $('#ledger-canvas'), g = lc.getContext('webgl', { antialias: false, depth: false });
+  if (!g) lc.closest('figure').hidden = true;
+  else {
+    const N = 300, FLAG = 12, sec = spot($('.pin-wrap')), marks = $$('.dots span'), steps = $$('.steps li');
     let s = 11; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
     const flagged = new Set(); while (flagged.size < FLAG) flagged.add(Math.floor(rnd() * N));
-    const pts = []; for (let j = 0; j < 3; j++) for (let i = 0; i < N; i++) {
-      const a = rnd() * 6.283, r = Math.sqrt(rnd()); pts.push({ i, j, a, r, d: rnd() * .35, ph: rnd() * 6.283 });
-    }
-    const slot = [], order = [...flagged]; let m = 0;
+    const order = [...flagged], slot = []; let m = 0;
     for (let i = 0; i < N; i++) slot[i] = flagged.has(i) ? -1 - order.indexOf(i) : m++;
-    let W = 0, H = 0, p = still ? 1 : 0, on = true, drawn = -1;
-    const fit = () => { const r = lc.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; lc.width = W * d; lc.height = H * d; g.setTransform(d, 0, 0, d, 0, 0); drawn = -1; draw(0); };
-    const COL = ['#1a34e8', '#7db4ff', '#0b1020'], LAB = ['Orders', 'Razorpay payouts', 'Bank statement'];
-    function draw(t) {
-      if (!W) return; g.clearRect(0, 0, W, H);
-      const narrow = W < 520, cr = Math.min(W * .15, H * .2), fs = narrow ? 13 : 15;
-      const cols = 24, rows = 12, gw = Math.min(W * .94, H * 1.35), step = gw / cols, gx = (W - gw) / 2 + step / 2, gy = H * .16, r0 = Math.max(1.5, cr / 40), r1 = step * .33;
-      for (const q of pts) {
-        const e = ease(clamp((p * 1.35 - q.d) / .8)), sl = slot[q.i];
-        const cx = W * (.17 + .33 * q.j), cy = H * .42;
-        const x0 = cx + Math.cos(q.a + t * .00012) * q.r * cr, y0 = cy + Math.sin(q.a + t * .00012) * q.r * cr + Math.sin(t * .0011 + q.ph) * 2;
-        let x1, y1;
-        if (sl >= 0) { x1 = gx + (sl % cols) * step; y1 = gy + Math.floor(sl / cols) * step; }
-        else { x1 = gx + (-sl - 1) * step * 1.5; y1 = gy + rows * step + H * .13; if (q.j === 1) x1 += r1 * .9; if (q.j === 2) y1 += r1 * .9; }
-        const bend = Math.sin(e * Math.PI) * 46 * (q.j - 1 || .5);
-        g.globalAlpha = sl >= 0 && q.j ? 1 - clamp((e - .82) / .18) : 1;
-        g.fillStyle = sl < 0 && e > .5 ? (q.j === 2 ? '#0b1020' : '#ff4b3e') : COL[q.j];
-        g.beginPath(); g.arc(mix(x0, x1, e) + bend * .5, mix(y0, y1, e) + bend, mix(r0, r1, e), 0, 6.283); g.fill();
-      }
-      g.textAlign = 'center'; g.font = `600 ${fs}px "Mona Sans",sans-serif`; g.fillStyle = '#0b1020';
-      const la = 1 - clamp(p * 6); g.globalAlpha = la;
-      if (la > 0) LAB.forEach((l, j) => { const x = W * (.17 + .33 * j), y = H * .42 + cr + 30; narrow && j === 1 ? (g.fillText('Razorpay', x, y), g.fillText('payouts', x, y + 17)) : g.fillText(l, x, y); });
-      g.textAlign = 'left'; g.globalAlpha = clamp((p - .82) * 8);
-      if (p > .82) { g.fillText('Matched automatically', gx - r1, gy - r1 - 12); g.fillText('12 flagged for a person', gx - r1, gy + rows * step + H * .13 - r1 - 12); }
-      g.globalAlpha = 1;
-    }
-    new ResizeObserver(fit).observe(lc); if (document.fonts) document.fonts.ready.then(() => draw(0));
+    const data = []; for (let j = 0; j < 3; j++) for (let i = 0; i < N; i++) data.push(rnd() * 6.283, Math.sqrt(rnd()), rnd() * .35, rnd() * 6.283, j, slot[i]);
+    const VS = `attribute vec4 a; attribute vec2 b; uniform vec2 S; uniform vec4 G; uniform vec3 Z; uniform float p, t, d; varying vec4 c;
+      void main(){ float j=b.x, sl=b.y, e=clamp((p*1.35-a.z)/.8,0.,1.); e=e<.5?4.*e*e*e:1.-pow(2.-2.*e,3.)/2.;
+        float w=a.x+t*.12;
+        vec2 h=vec2(S.x*(.17+.33*j),S.y*.42)+vec2(cos(w),sin(w))*a.y*Z.x+vec2(0.,sin(t*1.1+a.w)*2.), q;
+        if(sl>-.5) q=vec2(G.y+mod(sl,24.)*G.x, G.z+floor((sl+.5)/24.)*G.x);
+        else q=vec2(G.y+(-sl-1.)*G.x*1.5, G.w)+Z.z*.9*vec2(j==1.?1.:0., j==2.?1.:0.);
+        float k=sin(e*3.14159)*46.*(j==1.?.5:j-1.);
+        vec2 o=mix(h,q,e)+vec2(k*.5,k);
+        float al=sl>-.5&&j>.5?1.-clamp((e-.82)/.18,0.,1.):1.;
+        vec3 x=j<.5?vec3(.102,.204,.91):j<1.5?vec3(.49,.706,1.):vec3(.043,.063,.125);
+        if(sl<-.5&&e>.5&&j<1.5) x=vec3(1.,.294,.243);
+        c=vec4(x,1.)*al; gl_PointSize=(mix(Z.y,Z.z,e)*2.+1.)*d; gl_Position=vec4(o.x/S.x*2.-1.,1.-o.y/S.y*2.,0.,1.); }`;
+    const FS = 'precision mediump float; varying vec4 c; void main(){ gl_FragColor=c*(1.-smoothstep(.8,1.,length(gl_PointCoord-.5)*2.)); }';
+    const P = g.createProgram();
+    for (const [type, src] of [[g.VERTEX_SHADER, VS], [g.FRAGMENT_SHADER, FS]]) { const x = g.createShader(type); g.shaderSource(x, src); g.compileShader(x); g.attachShader(P, x); }
+    g.bindAttribLocation(P, 0, 'a'); g.bindAttribLocation(P, 1, 'b'); g.linkProgram(P); g.useProgram(P);
+    g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array(data), g.STATIC_DRAW);
+    g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 4, g.FLOAT, false, 24, 0);
+    g.enableVertexAttribArray(1); g.vertexAttribPointer(1, 2, g.FLOAT, false, 24, 16);
+    g.enable(g.BLEND); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA);
+    const U = {}; for (const n of ['S', 'G', 'Z', 'p', 't', 'd']) U[n] = g.getUniformLocation(P, n);
+    let p = still ? 1 : 0, k = p, on = true, cur = -1, shown = '';
+    const draw = t => {
+      g.uniform1f(U.p, p); g.uniform1f(U.t, t / 1000); g.clear(g.COLOR_BUFFER_BIT); g.drawArrays(g.POINTS, 0, N * 3);
+      const a = (1 - clamp(p * 6)).toFixed(2), b = clamp((p - .82) * 8).toFixed(2);
+      if (a + b !== shown) { shown = a + b; marks.forEach((x, i) => { x.style.opacity = i < 3 ? a : b; }); }
+    };
+    new ResizeObserver(() => {
+      const d = Math.min(devicePixelRatio || 1, 2), W = lc.clientWidth, H = lc.clientHeight; if (!W) return;
+      const cr = Math.min(W * .15, H * .2), gw = Math.min(W * .94, H * 1.35), st = gw / 24, gx = (W - gw) / 2 + st / 2, gy = H * .16, low = gy + 12 * st + H * .13, r1 = st * .33;
+      lc.width = W * d; lc.height = H * d; g.viewport(0, 0, lc.width, lc.height);
+      g.uniform2f(U.S, W, H); g.uniform4f(U.G, st, gx, gy, low); g.uniform3f(U.Z, cr, Math.max(1.5, cr / 40), r1); g.uniform1f(U.d, d);
+      marks.forEach((x, i) => { x.style.left = (i < 3 ? W * (.17 + .33 * i) : gx - r1) + 'px'; x.style.top = (i < 3 ? H * .42 + cr + 14 : (i < 4 ? gy : low) - r1 - 30) + 'px'; });
+      draw(performance.now());
+    }).observe(lc);
     if (!still) {
       seen(lc, v => { on = v; });
-      const steps = $$('.steps li'); let cur = -1;
       jobs.push(t => {
         if (!on) return;
-        const r = sec.getBoundingClientRect(), span = r.height - innerHeight, k = clamp((-r.top) / span);
+        const at = clamp((sy - sec.top) / (sec.h - vh)), was = p; if (Math.abs(at - k) > 1e-4) k += (at - k) * .2;   // glide to where the page is
         p = clamp((k - .12) / .66);
         const st = k < .2 ? 0 : k < .74 ? 1 : 2;
         if (st !== cur) { cur = st; steps.forEach((l, i) => l.classList.toggle('on', i === st)); }
-        if (p < 1 || drawn !== 1) { draw(t); drawn = p; }
+        if (p < 1 || was < 1) draw(t);
       });
     }
   }
@@ -169,54 +150,38 @@
   /* ---------- GEMM race: same work, true ratios ---------- */
   const race = $('.race');
   if (race && !still) {
-    const lanes = $$('.lane', race).map(el => ({ el, v: +el.dataset.v, f: $('.fill', el), s: $('.pct', el) }));
-    const best = 693, SEC = 1100; let t0 = 0, on = false, started = false;
-    const go = () => { t0 = performance.now(); started = true; race.classList.add('run'); };
-    $('#again').hidden = false; $('#again').addEventListener('click', go);
-    seen(race, v => { on = v; if (v && !started) go(); }, { threshold: .45 });
-    jobs.push(t => {
-      if (!started || !on) return;
-      for (const l of lanes) {
-        const k = clamp((t - t0) / (SEC * best / l.v)); l.f.style.transform = `translateX(${((k - 1) * 100).toFixed(2)}%)`;
-        const s = k >= 1 ? 'Done' : (k * 100).toFixed(k < .1 ? 1 : 0) + '%'; if (l.s.textContent !== s) l.s.textContent = s;
-      }
-    });
+    const best = 693, SEC = 1100, lanes = $$('.lane', race).map(el => ({ time: SEC * best / el.dataset.v, f: $('.fill', el), s: $('.pct', el) }));
+    let tick = 0;
+    const text = () => { for (const l of lanes) { const k = l.a ? clamp(l.a.currentTime / l.time) : 0; l.s.textContent = k >= 1 ? 'Done' : (k * 100).toFixed(k < .1 ? 1 : 0) + '%'; } };
+    const run = () => {
+      race.classList.add('run');
+      for (const l of lanes) { l.a && l.a.cancel(); l.a = l.f.animate([{ transform: 'translateX(-100%)' }, { transform: 'none' }], { duration: l.time, fill: 'both' }); }
+    };
+    $('#again').hidden = false; $('#again').addEventListener('click', run);
+    seen(race, v => { clearInterval(tick); if (v) { if (!lanes[0].a) run(); tick = setInterval(text, 100); } }, { threshold: .45 });
   }
 
-  /* ---------- DealMind: a memory that keeps growing ---------- */
-  const blob = $('#blob');
-  if (blob) {
-    const orb = $$('.orb'), nodes = $$('.agent'), C = 300, R = 205; let on = false, phase = 0, active = -1;
-    const shape = (t, r, wob) => {
-      const P = []; for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283, q = r + Math.sin(t * .0011 + i * 2.1) * wob + Math.sin(t * .0007 + i * 1.3) * wob * .7; P.push([C + Math.cos(a) * q, C + Math.sin(a) * q]); }
-      let d = ''; for (let i = 0; i < 8; i++) {   // closed Catmull-Rom as cubic curves
-        const [a, b, c, e] = [P[(i + 7) % 8], P[i], P[(i + 1) % 8], P[(i + 2) % 8]];
-        if (!i) d = `M${b[0].toFixed(1)} ${b[1].toFixed(1)}`;
-        d += `C${(b[0] + (c[0] - a[0]) / 6).toFixed(1)} ${(b[1] + (c[1] - a[1]) / 6).toFixed(1)} ${(c[0] - (e[0] - b[0]) / 6).toFixed(1)} ${(c[1] - (e[1] - b[1]) / 6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`;
-      } return d + 'Z';
-    };
-    blob.setAttribute('d', shape(0, 96, 7));
-    if (!still) {
-      seen(blob, v => { on = v; });
-      jobs.push((t, ms) => {
-        if (!on) return; phase += ms / 9000;
-        blob.setAttribute('d', shape(t, 88 + 16 * (phase % 1), 9));
-        orb.forEach((o, i) => { const a = (phase - i * .022) * 6.283 - 2.356; o.setAttribute('cx', C + Math.cos(a) * R); o.setAttribute('cy', C + Math.sin(a) * R); });
-        const k = Math.floor((phase % 1) * 4 + .15) % 4; if (k !== active) { active = k; nodes.forEach((e, i) => e.classList.toggle('on', i === k)); }
-      });
-    }
+  /* ---------- DealMind: the lit agent follows the orbit (the motion itself is CSS) ---------- */
+  const mesh = $('.mesh');
+  if (mesh && !still) {
+    const orbit = $('.orbit', mesh), nodes = $$('.agent', mesh); let tick = 0;
+    seen(mesh, v => {
+      mesh.classList.toggle('go', v); clearInterval(tick);
+      if (v) tick = setInterval(() => { const a = orbit.getAnimations()[0], k = a ? Math.floor(a.currentTime / 2250 + .15) % 4 : 0; nodes.forEach((e, i) => e.classList.toggle('on', i === k)); }, 150);
+    });
   }
 
   /* ---------- project index: filter + a preview that trails the pointer ---------- */
   const rows = $$('.row'), chips = $$('.chip'), count = $('#count');
-  rows.forEach((r, i) => { r.style.viewTransitionName = 'row' + i; });
   chips.forEach(c => c.addEventListener('click', () => {
-    const f = c.dataset.f, go = () => {
+    const f = c.dataset.f, apply = () => {
       chips.forEach(x => x.setAttribute('aria-pressed', x === c));
       let k = 0; rows.forEach(r => { const v = f === 'all' || r.dataset.t.split(' ').includes(f); r.hidden = !v; k += v; });
       count.textContent = k + (k === 1 ? ' project' : ' projects');
     };
-    document.startViewTransition && !still ? document.startViewTransition(go) : go();
+    if (!document.startViewTransition || still) return apply();
+    rows.forEach((r, i) => { r.style.viewTransitionName = 'row' + i; });   // named only while filtering
+    document.startViewTransition(apply).finished.finally(() => rows.forEach(r => { r.style.viewTransitionName = ''; }));
   }));
   const pv = $('.peek');
   if (!still && matchMedia('(hover:hover) and (min-width:900px)').matches) {
@@ -250,7 +215,7 @@
     };
     links.forEach((a, i) => {
       a.setAttribute('role', 'button');
-      a.addEventListener('click', e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); show(i); if (innerWidth < 860) { const y = panel.getBoundingClientRect().top + scrollY - 90; lenis ? lenis.scrollTo(y) : scrollTo(0, y); } });
+      a.addEventListener('click', e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); show(i); if (innerWidth < 860) { go(panel.getBoundingClientRect().top + scrollY - 90); } });
       a.addEventListener('keydown', e => { if (e.key === ' ') { e.preventDefault(); a.click(); } });
     });
     show(0);
@@ -262,11 +227,17 @@
     setTimeout(() => { b.textContent = 'Copy address'; }, 2000);
   }); });
   const box = $('dialog');
-  $$('.zoom').forEach(b => b.addEventListener('click', () => { const i = $('img', b); $('img', box).src = i.src; $('img', box).alt = i.alt; box.showModal(); lenis && lenis.stop(); }));
-  box.addEventListener('click', () => box.close()); box.addEventListener('close', () => lenis && lenis.start());
+  $$('.zoom').forEach(b => b.addEventListener('click', () => { const i = $('img', b); $('img', box).src = i.src; $('img', box).alt = i.alt; box.showModal(); root.classList.add('held'); }));
+  box.addEventListener('click', () => box.close()); box.addEventListener('close', () => root.classList.remove('held'));
 
+  measure(); new ResizeObserver(measure).observe(document.body); addEventListener('resize', measure);
   let prev = performance.now();
-  const loop = t => { const ms = Math.min(t - prev, 100); prev = t; lenis && lenis.raf(t); for (const j of jobs) j(t, ms); requestAnimationFrame(loop); };
-  if (jobs.length || lenis) requestAnimationFrame(loop);
-  window.__ready = { inks, jobs: jobs.length };
+  const loop = t => {
+    requestAnimationFrame(loop);
+    const ms = t - prev; if (ms < 10) return;         // 60 to 90 updates a second is smooth; 144 only burns battery
+    prev = t; const y = scrollY; if (y !== sy) { vel = y - sy; sy = y; moved = t; }
+    for (const j of jobs) j(t, Math.min(ms, 100));
+  };
+  if (jobs.length) requestAnimationFrame(loop);
+  window.__ready = { inks };
 })();
